@@ -28,15 +28,16 @@ const ZOOM_HREF = '/contact';
 const DEMO_HREF = '/contact?demo=true';
 
 export const metadata: Metadata = {
-  title: 'Upgrade Your Coding Program · Teacher-Proof STEM Curriculum · GoCoding',
+  title: 'Teacher-Proof Curriculum for Coding Centers',
   description:
-    'Your coding program depends on one teacher. Replace the homemade with 15 professional programs, ages 4–13. $40/month. Free demo lesson.',
+    'Your coding program depends on one teacher. Replace the homemade with 15+ professional programs, ages 4–13. $40/month. Free demo lesson.',
   alternates: { canonical: '/for-coding-centers' },
   openGraph: {
     title: 'Upgrade Your Coding Program · GoCoding',
     description:
       'Teacher-proof STEM curriculum for afterschool centers. $40/month.',
     type: 'website',
+    images: ['/images/og-image.png'],
     url: '/for-coding-centers',
   },
 };

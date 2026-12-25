@@ -1,0 +1,197 @@
+[
+  {
+    "slug": "add-coding-classes-without-coding-teacher",
+    "title": "How to Add Coding Classes Without Hiring a Coding Teacher",
+    "description": "Use a scripted, licensed curriculum and the teacher you already have. The steps, the equipment, and the math for a first group of 5 kids.",
+    "updated": "2026-12-25",
+    "answer": "You can add coding classes to an afterschool or tutoring center without hiring a programmer. License a scripted curriculum, pick one age group, and have a teacher you already employ run a free trial lesson. With a flat $40/month license, one enrolled student covers the cost.",
+    "sections": [
+      {
+        "heading": "Why you do not need a programmer",
+        "paragraphs": [
+          "A beginner class needs someone who can manage a room and follow a plan. The coding knowledge can live in the lesson script: what to say, what to show, and when to let kids work.",
+          "It also protects you when a teacher leaves. If the course lives in one person's head, it leaves with them. If it lives in written lessons, the next teacher picks up where the last one stopped."
+        ]
+      },
+      {
+        "heading": "The 5 steps",
+        "list": [
+          "Pick one age group. Start with the age you already have the most of. Do not launch three programs at once.",
+          "Pick one program for that age. For example: block coding for ages 5–6, Minecraft for 7–8, Roblox for 11+, Python for 12+.",
+          "Choose the teacher. Look for someone who is good with kids and follows a plan. A computer science degree is not needed.",
+          "Run one trial lesson with families you already have. Kids should finish with something they built and can show a parent.",
+          "Open the group when 5 families say yes. Add a second group only when the first is full."
+        ]
+      },
+      {
+        "heading": "What equipment you need",
+        "paragraphs": [
+          "Coding needs one laptop or tablet per student. Robotics also needs a kit, usually $70–$350 depending on the course. If money is tight, start with coding and add robotics later."
+        ]
+      },
+      {
+        "heading": "The math for a first group",
+        "table": {
+          "head": ["Line", "Per month"],
+          "rows": [
+            ["5 students × $150", "$750"],
+            ["Curriculum license", "−$40"],
+            ["Left before teacher pay", "$710"]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. Subtract what you pay your teacher for that hour and a half each week. Rent usually does not change, because you are using a room you already have."
+        ]
+      },
+      {
+        "heading": "Mistakes to avoid",
+        "list": [
+          "Building the course yourself first. 36 lesson plans can take 100+ hours before a single child enrolls.",
+          "Buying robotics kits before you know families want the class.",
+          "Selling \"coding\" to parents. Show them what their child made instead."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a teacher with no coding experience teach kids to code?",
+        "a": "Yes, at beginner level, if every lesson is scripted. The teacher reads the plan, tries the project once, and guides the room."
+      },
+      {
+        "q": "How many students do I need to start?",
+        "a": "Most centers run groups of 5 to 10. At $150 per month per child, one student already covers a $40 license."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "coding-curriculum-cost",
+    "title": "How Much Does a Coding Curriculum Cost for an Afterschool Center?",
+    "description": "What five options cost: flat license, per-student, per-seat, building your own, and buying a coding franchise. With sources.",
+    "updated": "2026-12-25",
+    "answer": "A coding curriculum for an afterschool center costs from $480 a year for one flat-price licensed program to about $2,000–$3,600 a year for the per-seat and per-school licenses we checked. Writing your own can cost $5,000–$15,000 in labor. Opening a Code Ninjas franchise center costs $174,750 or more.",
+    "sections": [
+      {
+        "heading": "Five options side by side",
+        "table": {
+          "head": ["Option", "Published price", "How you pay"],
+          "rows": [
+            ["GoCoding (that's us)", "$40/month per program = $480/year", "Flat. Any number of students."],
+            ["Tynker for Schools", "$20 per student or $3,600 per school (elementary plan)", "Per student or per school"],
+            ["Mastery Coding, CS Foundations", "$1,995 for 30 seats, 1 year", "Per seat, renews yearly"],
+            ["Write it yourself", "$5,000–$15,000 at $50–$150/hour for 100+ hours", "Once, plus updates"],
+            ["Code Ninjas franchise", "$174,750–$298,250 to open, plus 8% royalty", "Upfront plus a share of sales"]
+          ]
+        },
+        "paragraphs": [
+          "We sell the first option, so check the others yourself. Prices were checked in December 2026 and vendors change them. Ask each one for a current quote."
+        ]
+      },
+      {
+        "heading": "Per-student or flat price: which is cheaper?",
+        "paragraphs": [
+          "It depends on your headcount. At $20 per student, 24 students cost $480, the same as one flat program at $40/month. Below that, per-student can be cheaper, unless there is a minimum order. Above it, flat wins, and the gap grows with every child you enroll.",
+          "Also compare what is inside. A self-paced platform gives students screens to work through. A lesson-plan license gives your teacher a class to run."
+        ]
+      },
+      {
+        "heading": "Costs people forget",
+        "list": [
+          "Teacher pay for class time and prep time.",
+          "Laptops or tablets, if you do not have them.",
+          "Robotics kits: usually $70–$350 each.",
+          "Setup fees, minimum seats, and yearly contracts. Ask before you sign."
+        ]
+      },
+      {
+        "heading": "When free is enough",
+        "paragraphs": [
+          "Code.org is free and good. If you want a short coding club and have a teacher happy to plan it, start there. Pay for a curriculum when you need a full year of lessons, parent reports, and a class families pay for every month."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the cheapest way to add coding to an afterschool program?",
+        "a": "Free materials such as Code.org cost nothing but need more planning from your teacher. Among paid options, a flat license at $40/month per program costs $480 a year with no per-student fee."
+      },
+      {
+        "q": "Is a coding franchise worth it for an existing center?",
+        "a": "A franchise makes sense if you want a known brand and a separate business. If you already have rooms, teachers, and families, licensing a curriculum lets you add the class without a franchise fee or royalty."
+      }
+    ],
+    "sources": [
+      { "label": "Tynker, Elementary School Plan", "url": "https://camps.tynker.com/elementary-school/coding-curriculum" },
+      { "label": "PCS Edventures, Computer Science Foundations", "url": "https://edventures.com/products/computer-science-foundations" },
+      { "label": "1851 Franchise, Code Ninjas costs (2025 FDD)", "url": "https://1851franchise.com/franchise-deep-dive-code-ninjas-franchise-costs-fees-profit-and-data-2721825" }
+    ]
+  },
+  {
+    "slug": "stem-curriculum-license-checklist",
+    "title": "10 Questions to Ask Before You License a STEM Curriculum",
+    "description": "A checklist for afterschool and tutoring center owners: price, contract, teacher prep, resale rights, and what to test first.",
+    "updated": "2026-12-25",
+    "answer": "Before you license a STEM curriculum, ask to run one full lesson with real kids. Then check four things: the total yearly price, the contract length, how much prep your teacher needs, and whether the license lets you charge families for the class.",
+    "sections": [
+      {
+        "heading": "Money and contract",
+        "list": [
+          "What is the total cost for one year with my number of students? Ask for one number, with setup fees and minimums included.",
+          "Does the price go up when I enroll more kids?",
+          "Can I leave any month, or am I signing for a year?",
+          "Am I allowed to charge families for this class? Some school licenses are written for classrooms, not for paid programs."
+        ]
+      },
+      {
+        "heading": "Teaching",
+        "list": [
+          "Can I see one complete lesson, not a sample page?",
+          "How long does a teacher prepare for each class?",
+          "What happens if my teacher leaves in the middle of the year?",
+          "How many weeks of lessons are included, and what comes next for a child who finishes?"
+        ]
+      },
+      {
+        "heading": "Parents and equipment",
+        "list": [
+          "What will parents see: reports, projects, a trial lesson?",
+          "What must I buy that is not in the price, such as laptops, software, or kits?"
+        ]
+      },
+      {
+        "heading": "Why this matters now",
+        "paragraphs": [
+          "Parents are asking for it. In the Afterschool Alliance's America After 3PM survey, 65% of parents said STEM matters when they choose an afterschool program, up from 53% in 2014."
+        ]
+      },
+      {
+        "heading": "Our own answers",
+        "table": {
+          "head": ["Question", "GoCoding"],
+          "rows": [
+            ["Yearly cost", "$480 per program ($40/month)"],
+            ["Per-student fee", "None"],
+            ["Contract", "None. Month to month."],
+            ["Teacher prep", "10 minutes per lesson"],
+            ["Lessons included", "36+, one school year"],
+            ["Not included", "Laptops or tablets; robotics kits ($70–$350)"],
+            ["Try first", "One complete demo lesson, free"]
+          ]
+        }
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does it mean to license a curriculum?",
+        "a": "You pay for the right to teach someone else's ready-made lessons in your center. You keep your own name, your own prices, and your own families. A franchise is different: you also buy the brand and usually pay a share of sales."
+      },
+      {
+        "q": "What is the best way to test a curriculum?",
+        "a": "Give one lesson to the teacher who would really run it, let them prepare alone, and watch from the back of the room. If the kids are busy and the teacher is calm, it works for your center."
+      }
+    ],
+    "sources": [
+      { "label": "K-12 Dive on the America After 3PM STEM report", "url": "https://www.k12dive.com/news/stem-in-after-school-programs-sees-extraordinary-growth/829309/" }
+    ]
+  }
+]

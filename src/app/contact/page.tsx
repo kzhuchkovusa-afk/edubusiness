@@ -25,6 +25,7 @@ export default function ContactPage() {
       <Section tone="surface" className="pt-20 pb-12 sm:pt-24">
         <div className="reveal max-w-3xl">
           <SectionHeading
+            as="h1"
             eyebrow="Book a call"
             title="Book a 15-minute call — and get a full program free for the summer."
             description="Tell us where to reach you. We'll call within one business day, walk you through the curriculum, and hand you a complete program — free for the entire summer."

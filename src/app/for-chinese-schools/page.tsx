@@ -160,7 +160,7 @@ export default function ChineseSchoolsPage() {
           <SectionHeading
             eyebrow="The pathway"
             title="From age 4 to 12+. They never outgrow your school."
-            description="15 programs across three tracks. Every year a new level — so there's always a reason to stay."
+            description="15+ programs across three tracks. Every year a new level — so there's always a reason to stay."
           />
         </div>
         <div className="reveal mt-10">

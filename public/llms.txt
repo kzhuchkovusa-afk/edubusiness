@@ -1,0 +1,41 @@
+# GoCoding
+
+> Licensed STEM curriculum (coding, robotics, digital art) for independent afterschool and tutoring centers in the US. $40/month per program, flat, with no per-student fee and no contract.
+
+Center owners use their own teachers, rooms, and prices. Lessons are scripted minute by minute, so teachers do not need a coding background. Prep takes about 10 minutes per lesson.
+
+## What a license includes
+- One full-year program: 36+ lessons, one 1.5-hour class per week
+- Student worksheets, homework, and assessments
+- Parent report templates
+- A scripted trial lesson
+- Marketing kit and pricing guide
+
+## Not included
+- Laptops or tablets
+- Robotics kits ($70-$350 depending on the course, bought from any supplier)
+
+## Programs
+- Coding (ages 5-12+): ScratchJr and Tynker, Minecraft, Delightrex 3D, Roblox, Python, Unity, 3D modeling
+- Robotics (ages 4-12+): from first robots to Arduino
+- Digital art (ages 4-11+): from tablet drawing to Procreate
+
+## Price
+- $40/month per program, any number of students
+- Month to month, cancel anytime
+- One complete demo lesson is free, no credit card
+
+## Key pages
+- [Programs](https://profitforafterschool.com/programs/)
+- [Pricing](https://profitforafterschool.com/pricing/)
+- [For afterschool centers](https://profitforafterschool.com/for-afterschool-centers/)
+- [For tutoring centers](https://profitforafterschool.com/for-tutoring-centers/)
+- [For coding centers](https://profitforafterschool.com/for-coding-centers/)
+- [For language schools](https://profitforafterschool.com/for-language-schools/)
+- [About](https://profitforafterschool.com/about/)
+- [Get a free demo lesson](https://profitforafterschool.com/contact/?demo=true)
+
+## Guides
+- [How to add coding classes without hiring a coding teacher](https://profitforafterschool.com/guides/add-coding-classes-without-coding-teacher/)
+- [How much a coding curriculum costs](https://profitforafterschool.com/guides/coding-curriculum-cost/)
+- [10 questions to ask before you license a STEM curriculum](https://profitforafterschool.com/guides/stem-curriculum-license-checklist/)

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Container from '@/components/shared/Container';
+import JsonLd from '@/components/shared/JsonLd';
+import { faqSchema, licenseSchema } from '@/lib/schema';
 import Section from '@/components/shared/Section';
 import SectionHeading from '@/components/shared/SectionHeading';
 import Button from '@/components/shared/Button';
@@ -20,9 +22,9 @@ const DEMO_HREF = '/contact?demo=true';
 
 export const metadata: Metadata = {
   title:
-    'STEM Curriculum Pricing: $40/month — Licensed Lessons for Afterschool Centers',
+    'STEM Curriculum Pricing: $40/month per Program',
   description:
-    '$40/month for a full year of STEM lessons. 36+ lesson plans, homework, assessments, parent reports. 95% student retention. Best price guarantee. Try free.',
+    '$40/month for a full year of STEM lessons. 36+ lesson plans, homework, assessments, parent reports. 95% monthly student retention. Best price guarantee. Try free.',
   alternates: { canonical: '/pricing' },
 };
 
@@ -282,6 +284,8 @@ function CompareCell({ value, go }: { value: string; go?: boolean }) {
 export default function PricingPage() {
   return (
     <>
+      <JsonLd data={licenseSchema} />
+      <JsonLd data={faqSchema(faqs)} />
       {/* Section 1 — Hero */}
       <section className="relative overflow-hidden border-b border-border bg-bg">
         <div className="absolute inset-0 hero-grid opacity-70" aria-hidden />
@@ -291,12 +295,13 @@ export default function PricingPage() {
               <Sparkles className="h-3.5 w-3.5" />
               One price. Everything included.
             </span>
-            <div className="mt-6 font-heading text-[88px] font-extrabold leading-none text-primary sm:text-[104px]">
+            <h1 className="mt-6 font-heading text-[88px] font-extrabold leading-none text-primary sm:text-[104px]">
               $40
               <span className="align-top text-2xl font-bold text-text-muted sm:text-3xl">
                 /month
               </span>
-            </div>
+              <span className="sr-only"> per STEM program</span>
+            </h1>
             <p className="mx-auto mt-5 max-w-xl text-lg text-text-muted sm:text-xl">
               One full academic year of STEM lessons. Every week. Every plan.
               Every material. No setup fee. No royalty. No contract.

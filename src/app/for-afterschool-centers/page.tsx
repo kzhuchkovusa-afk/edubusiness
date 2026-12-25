@@ -30,7 +30,7 @@ const DEMO_ANCHOR = '#demo-form';
 
 export const metadata: Metadata = {
   title:
-    'STEM Curriculum for Afterschool Centers | Coding, Robotics, Digital Art | $40/mo | GoCoding',
+    'Afterschool STEM Curriculum: Coding & Robotics, $40/mo',
   description:
     'Add 15+ STEM programs to your afterschool center this week. Teacher-proof lesson plans, 10-min prep, ages 4-12+. $40/month per program. No contract. Free demo lesson.',
   alternates: { canonical: '/for-afterschool-centers' },
@@ -38,8 +38,9 @@ export const metadata: Metadata = {
     title:
       'Add Coding to Your Afterschool Center — Without Hiring a Coding Teacher',
     description:
-      '15 STEM programs. Your teachers. 10 minutes of prep. $40/month. No contract. Free demo lesson.',
+      '15+ STEM programs. Your teachers. 10 minutes of prep. $40/month. No contract. Free demo lesson.',
     type: 'website',
+    images: ['/images/og-image.png'],
     url: '/for-afterschool-centers',
   },
 };
@@ -195,7 +196,7 @@ const threePaths = [
   {
     badge: 'Path 3',
     title: 'Add GoCoding This Week',
-    body: '15 STEM programs. Your teachers. 10 minutes of prep. $40/month. First demo lesson free. No contract. If it doesn’t work, cancel. If it does — you just became the STEM afterschool center your families have been asking for.',
+    body: '15+ STEM programs. Your teachers. 10 minutes of prep. $40/month. First demo lesson free. No contract. If it doesn’t work, cancel. If it does — you just became the STEM afterschool center your families have been asking for.',
     tone: 'accent' as const,
   },
 ];
@@ -225,7 +226,7 @@ export default function AfterschoolCentersPage() {
               Without Hiring a Single New Teacher
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-text-muted sm:text-xl">
-              15 STEM programs your afterschool teachers deliver with 10 minutes
+              15+ STEM programs your afterschool teachers deliver with 10 minutes
               of prep. No coding experience needed. $40/month per program. No
               contract.
             </p>

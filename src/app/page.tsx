@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Container from '@/components/shared/Container';
+import JsonLd from '@/components/shared/JsonLd';
+import { faqSchema, licenseSchema } from '@/lib/schema';
 import Button from '@/components/shared/Button';
 import HomeDemoForm from '@/components/home/HomeDemoForm';
 import ProgramsTabs from '@/components/home/ProgramsTabs';
@@ -12,13 +14,14 @@ const CTA_ANCHOR = '#cta-form';
 export const metadata: Metadata = {
   title: 'STEM Curriculum for Afterschool Centers — $40/month',
   description:
-    'Ready-made coding, robotics & digital art lessons your teachers can run tomorrow. $40/month per program. 10-minute prep, no coding background, 95% student retention. Free demo lesson.',
+    'Ready-made coding, robotics & digital art lessons your teachers can run tomorrow. $40/month per program. 10-minute prep, no coding background, 95% monthly student retention. Free demo lesson.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'Add Coding to Your Center — Without Hiring a Coding Teacher',
     description:
       '15+ ready-made STEM programs. Your teachers. 10 minutes of prep. $40/month. Free demo lesson.',
     type: 'website',
+    images: ['/images/og-image.png'],
     url: '/',
   },
 };
@@ -163,6 +166,8 @@ const faqs = [
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={licenseSchema} />
+      <JsonLd data={faqSchema(faqs)} />
       {/* ===== 1. Hero ===== */}
       <section className="relative overflow-hidden">
         <div className="blob bg-brand" style={{ width: 560, height: 560, top: -200, right: -180 }} />

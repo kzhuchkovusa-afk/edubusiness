@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       'About GoCoding — Affordable STEM Curriculum for Independent Afterschool Centers',
   },
   description:
-    "Built by afterschool center operators, not consultants. 15+ STEM programs, $40/month, 95% student retention. Curriculum + business model + community. There's no scenario where you don't succeed.",
+    "Built by afterschool center operators, not consultants. 15+ STEM programs, $40/month, 95% monthly student retention. Curriculum + business model + community. There's no scenario where you don't succeed.",
   alternates: { canonical: '/about' },
 };
 

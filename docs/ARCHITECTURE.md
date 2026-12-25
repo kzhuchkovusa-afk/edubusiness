@@ -278,6 +278,14 @@ notifications → add an email notification per form.
 
 ---
 
+## Search and AI visibility
+
+- `src/lib/schema.ts` + `JsonLd`: schema.org data. Mark up only facts visible on the page.
+- `public/llms.txt`: plain-text summary. Update it when price or programs change.
+- Guides: add an entry to `src/content/guides/guides.json`; the page and sitemap entry are generated. Add the link to `llms.txt` by hand.
+- `public/<hex>.txt`: IndexNow key. Do not delete.
+- **Netlify publishes production from `claude/dev-task-implementation-pEbOM`**, so a push to that branch goes live.
+
 ## 11. Dark design system
 
 The site uses a dark theme (gocoding.tech style). Tokens are defined in

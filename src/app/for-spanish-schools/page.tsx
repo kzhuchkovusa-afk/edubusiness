@@ -17,7 +17,7 @@ import { cn } from '@/lib/utils';
 const DEMO_ANCHOR = '#demo-form';
 
 export const metadata: Metadata = {
-  title: 'STEM Curriculum for Spanish Schools | Coding & Robotics for Spanish Afterschool',
+  title: 'STEM Curriculum for Spanish Schools & Afterschool',
   description:
     'Add coding, robotics, and digital art to your Spanish afterschool program for $40/month. Scripted lessons, parent reports, marketing materials. Free demo lesson.',
   alternates: { canonical: '/for-spanish-schools' },
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description:
       'Add STEM to your Spanish school for $40/month. Keep families 4 extra years.',
     type: 'website',
+    images: ['/images/og-image.png'],
     url: '/for-spanish-schools',
   },
 };
@@ -305,7 +306,7 @@ export default function SpanishSchoolsPage() {
           <SectionHeading
             eyebrow="The pathway"
             title="From age 4 to 12+. They never outgrow your school."
-            description="15 programs across three tracks. Every year a new level — so there's always a reason to stay."
+            description="15+ programs across three tracks. Every year a new level — so there's always a reason to stay."
           />
         </div>
         <div className="reveal mt-10">

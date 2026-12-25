@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   title:
     '15+ STEM Programs for Afterschool Centers — Coding, Robotics & Digital Art',
   description:
-    'Licensed STEM curriculum: 15+ programs across Coding, Robotics, and Digital Art. Ages 4–12+. $40/month per program. Full-year lessons, 10-min teacher prep, 95% student retention.',
+    'Licensed STEM curriculum: 15+ programs across Coding, Robotics, and Digital Art. Ages 4–12+. $40/month per program. Full-year lessons, 10-min teacher prep, 95% monthly student retention.',
   alternates: { canonical: '/programs' },
 };
 

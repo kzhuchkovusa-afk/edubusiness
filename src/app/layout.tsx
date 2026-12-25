@@ -10,6 +10,8 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import StickyCTA from '@/components/layout/StickyCTA';
 import RevealScript from '@/components/shared/RevealScript';
+import JsonLd from '@/components/shared/JsonLd';
+import { organizationSchema } from '@/lib/schema';
 import { SITE_URL } from '@/lib/site';
 
 const jakarta = Plus_Jakarta_Sans({
@@ -47,7 +49,7 @@ export const metadata: Metadata = {
     template: '%s | GoCoding',
   },
   description:
-    'Licensed coding & robotics curriculum for independent afterschool and tutoring centers. $40/month. 10-minute teacher prep. 80% student retention.',
+    'Licensed coding & robotics curriculum for independent afterschool and tutoring centers. $40/month. 10-minute teacher prep. 95% monthly student retention.',
   openGraph: {
     title: 'GoCoding — Licensed STEM Curriculum for Afterschool Centers',
     description:
@@ -55,14 +57,14 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: 'GoCoding',
     type: 'website',
-    images: ['/images/og-image.svg'],
+    images: ['/images/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'GoCoding — Licensed STEM Curriculum',
     description:
       'Licensed coding & robotics curriculum for independent afterschool centers. $40/month.',
-    images: ['/images/og-image.svg'],
+    images: ['/images/og-image.png'],
   },
   robots: { index: true, follow: true },
   icons: {
@@ -87,6 +89,7 @@ export default function RootLayout({
         </noscript>
       </head>
       <body className="bg-ink text-ink-text">
+        <JsonLd data={organizationSchema} />
         <Header />
         <main id="main">{children}</main>
         <Footer />
