@@ -19,6 +19,7 @@ const cols = [
     heading: 'Company',
     links: [
       { href: '/guides', label: 'Guides for Owners' },
+      { href: '/calculator', label: 'Profit Calculator' },
       { href: '/about', label: 'About' },
       { href: '/contact', label: 'Contact' },
       { href: '/contact?demo=true', label: 'Get a Free Demo Lesson' },

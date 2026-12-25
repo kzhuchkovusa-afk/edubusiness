@@ -16,6 +16,7 @@ const paths = [
   '/programs/',
   '/pricing/',
   '/guides/',
+  '/calculator/',
   '/about/',
   '/contact/',
 ];

@@ -39,3 +39,4 @@ Center owners use their own teachers, rooms, and prices. Lessons are scripted mi
 - [How to add coding classes without hiring a coding teacher](https://profitforafterschool.com/guides/add-coding-classes-without-coding-teacher/)
 - [How much a coding curriculum costs](https://profitforafterschool.com/guides/coding-curriculum-cost/)
 - [10 questions to ask before you license a STEM curriculum](https://profitforafterschool.com/guides/stem-curriculum-license-checklist/)
+- [Coding class profit calculator](https://profitforafterschool.com/calculator/)
