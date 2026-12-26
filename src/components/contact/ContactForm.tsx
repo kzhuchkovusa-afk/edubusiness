@@ -53,7 +53,7 @@ export default function ContactForm() {
         <p className="text-lg font-semibold">Your spot is reserved.</p>
         <p className="mt-2 text-[15px] text-text-muted">
           We'll call you within one business day to schedule the Zoom and send
-          over your free summer program.
+          over your free summer 2027 program.
         </p>
       </div>
     );

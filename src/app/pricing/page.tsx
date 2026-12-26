@@ -465,6 +465,19 @@ export default function PricingPage() {
         <div className="reveal mt-8 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-lg leading-relaxed">{scenarioNote}</p>
         </div>
+        <div className="reveal mt-6 rounded-2xl border border-accent/30 bg-accent/[0.06] px-6 py-5 sm:px-8">
+          <h3 className="text-xl font-bold">One program free for summer 2027</h3>
+          <p className="mt-2 text-text-muted">
+            Book a 15-minute call and get a complete program, 36+ lessons, free
+            for the whole summer. No payment, no contract.
+          </p>
+          <Link
+            href="/contact"
+            className="mt-3 inline-block font-semibold text-cyan hover:underline"
+          >
+            Book a 15-minute call →
+          </Link>
+        </div>
       </Section>
 
       {/* Section 4 — Competitor comparison */}
