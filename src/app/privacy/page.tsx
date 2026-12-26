@@ -8,12 +8,13 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-/** Fact the site owner still has to confirm. None may remain at publication. */
-function Todo({ children }: { children: string }) {
+const EMAIL = 'info@gocoding.tech';
+
+function Email() {
   return (
-    <mark className="rounded bg-yellow-300 px-1 font-semibold text-black">
-      [УТОЧНИТЬ: {children}]
-    </mark>
+    <a href={`mailto:${EMAIL}`} className="text-cyan hover:underline">
+      {EMAIL}
+    </a>
   );
 }
 
@@ -35,7 +36,7 @@ const forms = [
     'For Korean Schools',
     'School name, NAKS affiliation, your name, email, number of students, what you would like to add to your school (optional)',
   ],
-  ['Call booking', 'Contact', 'Name, center name, phone number, email'],
+  ['Call booking', 'Contact', 'Name, center name, phone number, email, and whether you agreed to text messages (optional)'],
 ];
 
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
@@ -53,7 +54,7 @@ export default function PrivacyPage() {
       <article className="mx-auto max-w-3xl">
         <h1 className="text-3xl font-bold sm:text-5xl">Privacy Policy</h1>
         <p className="mt-3 text-sm text-text-muted">
-          Effective date: <Todo>дата публикации</Todo>
+          Effective date: December 26, 2026
         </p>
         <p className="mt-6 rounded-2xl border border-border bg-surface p-6 text-lg">
           We collect only what you type into our forms and basic technical data
@@ -63,12 +64,13 @@ export default function PrivacyPage() {
 
         <Block title="Who we are">
           <p>
-            This policy covers the website profitforafterschool.com. The site is
-            operated by <Todo>ArgoPrep Center LLC (DBA GoCoding)?</Todo>{' '}
+            This policy covers only the website profitforafterschool.com. Other
+            websites and online services have their own policies. The site is
+            operated by ArgoPrep Center LLC (DBA GoCoding)
             (“GoCoding,” “we,” “us”).
           </p>
           <p>
-            Questions about your data: <Todo>info@gocoding.tech?</Todo>
+            Questions about your data: <Email />
           </p>
         </Block>
 
@@ -111,21 +113,36 @@ export default function PrivacyPage() {
           <ul className="list-disc space-y-2 pl-6">
             <li>To send the demo lesson you asked for.</li>
             <li>To answer your question or review your application.</li>
-            <li>To call you and schedule a meeting.</li>
+            <li>To call you, or text you if you agreed to texts, and schedule a meeting.</li>
             <li>To keep the site working and block spam.</li>
           </ul>
+        </Block>
+
+        <Block title="Calls and text messages">
+          <p>
+            If you give us your phone number, we may call you about your
+            request. We text you only if you check the text message box in the
+            form. That box is optional, and you do not need to check it to get a
+            demo lesson or buy from us.
+          </p>
+          <p>
+            Message frequency varies. Message and data rates may apply. Reply
+            STOP to stop texts at any time, or HELP for help.
+          </p>
+          <p>
+            We do not share your mobile number or your consent to receive texts
+            with third parties or affiliates for their marketing.
+          </p>
         </Block>
 
         <Block title="Where it is stored and who receives it">
           <p>
             Form submissions are stored by Netlify, which hosts this site and
-            processes its forms, and are sent to our email inbox.{' '}
-            <Todo>попадают ли заявки ещё куда-то: CRM, рассылка, таблицы?</Todo>
+            processes its forms, and are sent to our email inbox.
           </p>
           <p>
             We do not sell your personal information or share it with third
-            parties for their own marketing.{' '}
-            <Todo>подтвердить, что это так</Todo>
+            parties for their own marketing.
           </p>
           <p>We may disclose information if the law requires it.</p>
         </Block>
@@ -133,20 +150,18 @@ export default function PrivacyPage() {
         <Block title="Cookies and tracking">
           <p>
             This website does not set cookies and does not use analytics or
-            advertising trackers. Links to other websites lead to services with
-            their own privacy policies.
+            advertising trackers.
           </p>
         </Block>
 
         <Block title="How long we keep it and how to delete it">
           <p>
             We keep your request while we are in touch with you about it, and
-            delete it when you ask us to, unless the law requires us to keep it.{' '}
-            <Todo>подходит, или указать точный срок?</Todo>
+            delete it when you ask us to, unless the law requires us to keep it.
           </p>
           <p>
             To see, correct, or delete your information, email{' '}
-            <Todo>info@gocoding.tech?</Todo> from the address you used in the
+            <Email /> from the address you used in the
             form.
           </p>
         </Block>
@@ -158,14 +173,6 @@ export default function PrivacyPage() {
             from children here. Please do not enter students’ names or other
             details about them in our forms. If you think a child has sent us
             information, email us and we will delete it.
-          </p>
-        </Block>
-
-        <Block title="Online lesson platform">
-          <p>
-            <Todo>
-              адрес платформы, есть ли у неё своя политика, какие данные учителей и учеников она собирает
-            </Todo>
           </p>
         </Block>
 
