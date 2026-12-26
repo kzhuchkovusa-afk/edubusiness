@@ -19,6 +19,7 @@ const paths = [
   '/calculator/',
   '/about/',
   '/contact/',
+  '/privacy/',
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

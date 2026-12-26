@@ -71,6 +71,9 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/8 pt-6 text-sm text-ink-muted sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} GoCoding. All rights reserved.</p>
+          <Link href="/privacy" className="hover:text-cyan hover:underline">
+            Privacy Policy
+          </Link>
           <p>Built for independent education businesses.</p>
         </div>
       </Container>

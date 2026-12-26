@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Button from '@/components/shared/Button';
+import PrivacyNote from '@/components/shared/PrivacyNote';
 import { Send } from 'lucide-react';
 
 const FORM_NAME = 'spanish-demo';
@@ -85,6 +86,7 @@ export default function SpanishDemoForm() {
           {state === 'submitting' ? 'Sending…' : 'Send Me the Demo Lesson'}{' '}
           <Send className="h-4 w-4" />
         </Button>
+        <PrivacyNote className="mt-3" />
         {state === 'error' && (
           <p className="mt-3 text-sm text-danger">
             Something went wrong. Please try again.

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Button from '@/components/shared/Button';
+import PrivacyNote from '@/components/shared/PrivacyNote';
 import { Send } from 'lucide-react';
 
 // Netlify Forms: this name must match the form in public/__forms.html so
@@ -93,6 +94,7 @@ export default function ContactForm() {
           {state === 'submitting' ? 'Sending…' : 'Reserve my call + free program'}{' '}
           <Send className="h-4 w-4" />
         </Button>
+        <PrivacyNote className="mt-3" />
         {state === 'error' && (
           <p className="mt-3 text-sm text-danger">
             Something went wrong. Please try again, or email us directly.
