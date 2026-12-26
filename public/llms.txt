@@ -5,7 +5,7 @@
 Center owners use their own teachers, rooms, and prices. Lessons are scripted minute by minute, so teachers do not need a coding background. Prep takes about 10 minutes per lesson.
 
 ## What a license includes
-- One full-year program: 36+ lessons, one 1.5-hour class per week
+- One program: 24–35 core lessons plus extra project and holiday lessons, one 1.5-hour class per week
 - Student worksheets, homework, and assessments
 - Parent report templates
 - A scripted trial lesson

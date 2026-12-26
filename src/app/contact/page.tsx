@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const offerPoints = [
-  'One complete program — 36+ lessons, yours free for the whole summer of 2027',
+  'One complete program — 24–35 core lessons plus extras, yours free for the whole summer of 2027',
   'Our most in-demand course — the one that keeps rooms full and kids coming back',
   'Profit from the very first month, plus our highest student retention rate',
   'Kids build real projects, parents see the value, teachers love the ready-made plans',

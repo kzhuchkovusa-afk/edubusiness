@@ -87,7 +87,7 @@ const features = [
   {
     icon: CalendarDays,
     title: 'Full-year curriculum',
-    sub: '36+ structured lessons',
+    sub: '24–35 core lessons plus extras',
   },
   { icon: Clock, title: '10-min teacher prep', sub: 'No coding background needed' },
   { icon: BarChart3, title: 'Progress tracking', sub: 'Assessments built in' },

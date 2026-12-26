@@ -134,7 +134,7 @@ const stats = [
 ];
 
 const pricingFeatures = [
-  '36+ minute-by-minute lesson plans',
+  '24–35 minute-by-minute lesson plans, plus extras',
   'Homework & student projects',
   'Progress tracking & assessments',
   'Parent feedback templates',

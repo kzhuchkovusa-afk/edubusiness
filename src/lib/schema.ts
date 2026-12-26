@@ -36,7 +36,7 @@ export const licenseSchema = {
   name: 'GoCoding STEM curriculum license',
   serviceType: 'Licensed STEM curriculum for afterschool and tutoring centers',
   description:
-    'One full-year program of 36+ scripted lessons in coding, robotics, or digital art, with homework, assessments, parent report templates, and a marketing kit. Flat monthly price, no per-student fee, no contract.',
+    'One program of 24–35 core scripted lessons plus extras in coding, robotics, or digital art, with homework, assessments, parent report templates, and a marketing kit. Flat monthly price, no per-student fee, no contract.',
   provider: { '@id': ORG_ID },
   audience: {
     '@type': 'BusinessAudience',

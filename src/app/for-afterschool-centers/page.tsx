@@ -274,7 +274,7 @@ export default function AfterschoolCentersPage() {
           <SectionHeading
             eyebrow="The solution"
             title="A STEM program library your teachers deliver in-house"
-            description="GoCoding gives you 14 ready-to-teach STEM programs across coding, robotics, and digital art. Ages 4 to 12+. Each program includes 36+ lesson plans — scripted minute by minute — so any afterschool teacher delivers professional classes with just 10 minutes of prep."
+            description="GoCoding gives you 14 ready-to-teach STEM programs across coding, robotics, and digital art. Ages 4 to 12+. Each program includes 24–35 core lesson plans plus extras — scripted minute by minute — so any afterschool teacher delivers professional classes with just 10 minutes of prep."
           />
         </div>
         <div className="mt-10 grid gap-5 md:grid-cols-3">

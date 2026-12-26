@@ -24,12 +24,12 @@ export const metadata: Metadata = {
   title:
     'STEM Curriculum Pricing: $40/month per Program',
   description:
-    '$40/month for a full year of STEM lessons. 36+ lesson plans, homework, assessments, parent reports. 95% monthly student retention. Best price guarantee. Try free.',
+    '$40/month for a full year of STEM lessons. 24–35 core lesson plans plus extras, homework, parent reports. 95% monthly student retention. Best price guarantee. Try free.',
   alternates: { canonical: '/pricing' },
 };
 
 const curriculum = [
-  '36+ structured lessons — full academic year, 1 class/week, 1.5 hours each',
+  '24–35 core lessons plus extras — academic year, 1 class/week, 1.5 hours each',
   'Minute-by-minute lesson plans (not outlines — actual scripts)',
   'Student worksheets and homework for every lesson',
   'Project-based learning — kids build something real every module',
@@ -166,11 +166,11 @@ const compareRows: { label: string; cells: string[] }[] = [
   },
   {
     label: 'Hours of content per year',
-    cells: ['54+', 'Varies', 'Varies', 'Varies', 'However many you write'],
+    cells: ['36+', 'Varies', 'Varies', 'Varies', 'However many you write'],
   },
   {
     label: 'Price per lesson plan',
-    cells: ['$1.11', '~$11/student', '~$5/student', 'N/A', 'Your hourly rate'],
+    cells: ['Under $1.70', '~$11/student', '~$5/student', 'N/A', 'Your hourly rate'],
   },
 ];
 
@@ -257,7 +257,7 @@ const faqs = [
   },
   {
     q: 'What is the "best price guarantee" exactly?',
-    a: 'If you find a licensed STEM curriculum for afterschool centers with comparable scope (36+ scripted lessons, homework, assessments, parent reports, trial lesson, marketing materials, full academic year) at a lower price than $40/month — send us the link. We will match it and give you an additional discount.',
+    a: 'If you find a licensed STEM curriculum for afterschool centers with comparable scope (24–35 core scripted lessons plus extras, homework, assessments, parent reports, trial lesson, marketing materials, full academic year) at a lower price than $40/month — send us the link. We will match it and give you an additional discount.',
   },
 ];
 
@@ -308,7 +308,7 @@ export default function PricingPage() {
             </p>
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-sm font-semibold shadow-card">
               <Coffee className="h-4 w-4 text-warning" />
-              That is $1.11 per lesson plan. Less than a coffee.
+              That is under $1.70 per core lesson plan. Less than a coffee.
             </p>
             <div className="mt-7 flex justify-center">
               <Button href={DEMO_HREF} size="lg">
@@ -368,8 +368,8 @@ export default function PricingPage() {
             Let us count what $40 actually gets you
           </h3>
           <p className="mt-3 text-[15px] text-text-muted">
-            36+ lesson plans × 1.5 hours = 54+ hours of structured teaching
-            content, plus 36 homework assignments, 36 assessment checkpoints,
+            24–35 core lesson plans × 1.5 hours = 36+ hours of structured
+            teaching content, plus extra lessons, homework, assessments,
             parent reports for every lesson, a scripted trial lesson, marketing
             templates, and an operations playbook —{' '}
             <span className="font-semibold text-text">
@@ -379,8 +379,8 @@ export default function PricingPage() {
           <div className="mt-5 grid gap-4 sm:grid-cols-3">
             {[
               { v: '$0.40', l: 'per document' },
-              { v: '$1.11', l: 'per lesson plan' },
-              { v: '$0.74', l: 'per hour of content' },
+              { v: 'Under $1.70', l: 'per core lesson plan' },
+              { v: 'Under $1.20', l: 'per hour of content' },
             ].map((x) => (
               <div
                 key={x.l}
@@ -468,8 +468,9 @@ export default function PricingPage() {
         <div className="reveal mt-6 rounded-2xl border border-accent/30 bg-accent/[0.06] px-6 py-5 sm:px-8">
           <h3 className="text-xl font-bold">One program free for summer 2027</h3>
           <p className="mt-2 text-text-muted">
-            Book a 15-minute call and get a complete program, 36+ lessons, free
-            for the whole summer. No payment, no contract.
+            Book a 15-minute call and get a complete program, 24–35 core
+            lessons plus extras, free for the whole summer. No payment, no
+            contract.
           </p>
           <Link
             href="/contact"
@@ -741,7 +742,7 @@ export default function PricingPage() {
         <Container>
           <div className="reveal mx-auto max-w-2xl rounded-3xl bg-primary p-10 text-center text-white shadow-card sm:p-14">
             <h2 className="text-3xl font-extrabold sm:text-4xl">
-              $40/month. 54+ hours of content. $1.11 per lesson.
+              $40/month. 36+ hours of content. Under $1.70 per core lesson.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-white/85">
               Try one lesson free. Your teacher runs it this week. If it works,

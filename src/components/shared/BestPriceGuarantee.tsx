@@ -5,7 +5,7 @@ export default function BestPriceGuarantee() {
         🏷️ Best Price Guarantee
       </h3>
       <p className="mt-2 text-[15px] leading-relaxed text-text-muted">
-        Found a comparable licensed STEM curriculum (36+ lesson plans, homework,
+        Found a comparable licensed STEM curriculum (24–35 core lesson plans plus extras, homework,
         assessments, scripted trial lesson) for less than $40/month? Send us the
         link — we&rsquo;ll beat the price. No fine print.
       </p>

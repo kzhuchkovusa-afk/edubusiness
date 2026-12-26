@@ -217,7 +217,7 @@ const includedLeft = {
   items: [
     'Full coding or robotics curriculum (your choice)',
     'Age groups: 4–6, 7–9, 10–13',
-    '36+ lessons covering the full academic year',
+    '24–35 core lessons plus extras for the academic year',
     'Minute-by-minute lesson plans',
     'Student worksheets, homework, projects',
     'Testing and progress tracking system',
@@ -623,7 +623,7 @@ export default function CodingCentersPage() {
         </div>
         <div className="reveal mt-6 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-[15px] leading-relaxed sm:text-base">
-            Each program: 36+ lessons, homework, tests, parent reports.
+            Each program: 24–35 core lessons plus extras, homework, tests, parent reports.
             $40/month per program. Start with Scratch — add more as you grow.
           </p>
         </div>

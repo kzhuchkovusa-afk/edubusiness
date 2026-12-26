@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: 'А если дети заскучают через 3 месяца, как с шахматами?',
-    a: 'Each program is 36+ unique lessons for a full year. Kids build games in Roblox, code characters, design levels. After 3 months they are just getting warmed up — they have not even started multiplayer projects yet.',
+    a: 'Each program has 24–35 core lessons, plus extra project and holiday lessons. Kids build games in Roblox, code characters, design levels. After 3 months they are just getting warmed up — they have not even started multiplayer projects yet.',
   },
   {
     q: '$40 в месяц — ещё одна статья расходов...',
