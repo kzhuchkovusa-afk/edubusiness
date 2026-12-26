@@ -229,7 +229,7 @@ const faqs = [
   },
   {
     q: 'How does this compare to hiring someone to write curriculum?',
-    a: 'A freelance curriculum developer charges $50–$150/hour. Writing 36 lesson plans takes 100+ hours minimum — that is $5,000–$15,000 for ONE program. GoCoding gives you 15+ programs at $40/month each. All tested. All updated annually.',
+    a: 'A freelance curriculum developer charges $50–$150/hour. Writing 36 lesson plans takes 100+ hours minimum — that is $5,000–$15,000 for ONE program. GoCoding gives you 14 programs at $40/month each. All tested. All updated annually.',
   },
   {
     q: 'What if I have 50 students — is it still $40?',

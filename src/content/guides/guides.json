@@ -309,8 +309,8 @@
             ],
             [
               "12+",
-              "Arduino and circuits",
-              "$70–$150"
+              "Physics through robots",
+              "$200–$350"
             ]
           ]
         },
@@ -398,7 +398,7 @@
     "title": "Which STEM Class to Offer at Each Age: 4 to 12+",
     "description": "A simple age-by-age table: what kids can do, which class fits, and what you need to buy.",
     "updated": "2026-12-26",
-    "answer": "Match the class to the age you already have most of. Ages 4–5 do best with screen-free robots and digital drawing. Ages 5–6 can start block coding. Ages 7–8 are ready for Minecraft coding and mechanical robots, 9–10 for 3D worlds, 11+ for Roblox, and 12+ for Python, Unity, or Arduino.",
+    "answer": "Match the class to the age you already have most of. Ages 4–5 do best with screen-free robots. Ages 5–6 can start block coding. Ages 7–8 are ready for Minecraft coding and mechanical robots, 9–10 for 3D worlds, 11+ for Roblox, and 12+ for Python, Unity, or physics in robotics.",
     "sections": [
       {
         "heading": "The table",
@@ -414,13 +414,13 @@
               "4–5",
               "—",
               "First robots, no screens",
-              "Digital art for kids"
+              "—"
             ],
             [
               "5–6",
               "Block coding: ScratchJr and Tynker",
               "Simple robots (age 6)",
-              "Digital art for kids"
+              "—"
             ],
             [
               "7–8",
@@ -442,8 +442,8 @@
             ],
             [
               "12+",
-              "Python, Unity, 3D modeling",
-              "Arduino, physics in robotics",
+              "Python, Unity",
+              "Physics in robotics",
               "—"
             ]
           ]

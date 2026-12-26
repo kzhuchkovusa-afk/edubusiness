@@ -30,7 +30,7 @@ const DEMO_HREF = '/contact?demo=true';
 export const metadata: Metadata = {
   title: 'Teacher-Proof Curriculum for Coding Centers',
   description:
-    'Your coding program depends on one teacher. Replace the homemade with 15+ professional programs, ages 4–13. $40/month. Free demo lesson.',
+    'Your coding program depends on one teacher. Replace the homemade with 14 professional programs, ages 4–13. $40/month. Free demo lesson.',
   alternates: { canonical: '/for-coding-centers' },
   openGraph: {
     title: 'Upgrade Your Coding Program · GoCoding',
@@ -188,7 +188,6 @@ const tracks: Track[] = [
       { age: 'Ages 9–10', name: 'Essential Skills', sub: 'Core Robotics' },
       { age: 'Ages 11+', name: 'Robotics Prime', sub: 'Advanced Build' },
       { age: 'Ages 12+', name: 'Physics + Eng', sub: 'Applied Robotics' },
-      { age: 'Ages 12+', name: 'Arduino', sub: 'Real Hardware' },
     ],
   },
   {
@@ -196,7 +195,6 @@ const tracks: Track[] = [
     name: 'Creativity Track',
     tone: 'accent',
     steps: [
-      { age: 'Ages 4–6', name: 'Digital Art', sub: 'First Creations' },
       { age: 'Ages 7–8', name: 'Drawing Pro', sub: 'Digital Drawing' },
       { age: 'Ages 11+', name: 'Procreate', sub: 'Illustration' },
     ],

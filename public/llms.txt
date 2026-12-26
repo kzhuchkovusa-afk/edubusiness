@@ -16,9 +16,9 @@ Center owners use their own teachers, rooms, and prices. Lessons are scripted mi
 - Robotics kits ($70-$350 depending on the course, bought from any supplier)
 
 ## Programs
-- Coding (ages 5-12+): ScratchJr and Tynker, Minecraft, Delightrex 3D, Roblox, Python, Unity, 3D modeling
-- Robotics (ages 4-12+): from first robots to Arduino
-- Digital art (ages 4-11+): from tablet drawing to Procreate
+- Coding (ages 5-12+): ScratchJr and Tynker, Minecraft, Delightrex 3D, Roblox, Python, Unity
+- Robotics (ages 4-12+): from first robots to physics in robotics
+- Digital art (ages 7-11+): from tablet drawing to Procreate
 
 ## Price
 - $40/month per program, any number of students

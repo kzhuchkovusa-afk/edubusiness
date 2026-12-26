@@ -32,9 +32,9 @@ const DEMO_HREF = '/contact?demo=true';
 
 export const metadata: Metadata = {
   title:
-    '15+ STEM Programs for Afterschool Centers — Coding, Robotics & Digital Art',
+    '14 STEM Programs for Afterschool Centers — Coding, Robotics & Digital Art',
   description:
-    'Licensed STEM curriculum: 15+ programs across Coding, Robotics, and Digital Art. Ages 4–12+. $40/month per program. Full-year lessons, 10-min teacher prep, 95% monthly student retention.',
+    'Licensed STEM curriculum: 14 programs across Coding, Robotics, and Digital Art. Ages 4–12+. $40/month per program. Full-year lessons, 10-min teacher prep, 95% monthly student retention.',
   alternates: { canonical: '/programs' },
 };
 
@@ -80,7 +80,7 @@ const trackText: Record<Tone, string> = {
 const trackAges: Record<string, string> = {
   coding: 'Ages 5–12+',
   robotics: 'Ages 4–12+',
-  creativity: 'Ages 4–11+',
+  creativity: 'Ages 7–11+',
 };
 
 const features = [
@@ -167,7 +167,7 @@ export default function ProgramsPage() {
             <div className="reveal">
               <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/15 px-4 py-2 text-[13px] font-semibold text-brand-light">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-grass" />
-                15+ programs · 3 tracks · Ages 4–12+
+                14 programs · 3 tracks · Ages 4–12+
               </span>
               <h1 className="mt-6 font-heading text-[34px] font-bold leading-[1.1] text-white sm:text-5xl md:text-[52px]">
                 One subscription. A full year of lessons.{' '}

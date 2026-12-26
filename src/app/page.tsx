@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Add Coding to Your Center — Without Hiring a Coding Teacher',
     description:
-      '15+ ready-made STEM programs. Your teachers. 10 minutes of prep. $40/month. Free demo lesson.',
+      '14 ready-made STEM programs. Your teachers. 10 minutes of prep. $40/month. Free demo lesson.',
     type: 'website',
     images: ['/images/og-image.png'],
     url: '/',
@@ -126,7 +126,7 @@ const stats = [
     card: 'border-flame/15 bg-flame/[0.06]',
   },
   {
-    value: '15+',
+    value: '14',
     label: 'Programs across 3 tracks',
     cls: 'text-gradient',
     card: 'border-cyan/15 bg-cyan/[0.06]',
@@ -234,7 +234,7 @@ export default function HomePage() {
               </div>
 
               <Metric icon="🚀" label="To launch" value="2 weeks" tone="green" />
-              <Metric icon="📚" label="Programs" value="15+" />
+              <Metric icon="📚" label="Programs" value="14" />
               <Metric
                 icon="⏱️"
                 label="Teacher prep"
@@ -362,7 +362,7 @@ export default function HomePage() {
               The Programs
             </div>
             <h2 className="mt-3 font-heading text-3xl font-bold text-white sm:text-[40px]">
-              15+ programs across three tracks. Ages 4 to 12+.
+              14 programs across three tracks. Ages 4 to 12+.
             </h2>
             <p className="mt-4 text-[15px] text-ink-muted">
               Coding, Robotics and Creativity — each program is a full academic

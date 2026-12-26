@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       'About GoCoding — Affordable STEM Curriculum for Independent Afterschool Centers',
   },
   description:
-    "Built by afterschool center operators, not consultants. 15+ STEM programs, $40/month, 95% monthly student retention. Curriculum + business model + community. There's no scenario where you don't succeed.",
+    "Built by afterschool center operators, not consultants. 14 STEM programs, $40/month, 95% monthly student retention. Curriculum + business model + community. There's no scenario where you don't succeed.",
   alternates: { canonical: '/about' },
 };
 
@@ -66,7 +66,7 @@ const pillars = [
   {
     tone: 'primary' as const,
     title: 'The curriculum',
-    body: ['15+ battle-tested programs across Coding, Robotics, and Digital Art. Ages 4 to 12+. Each covers a full academic year — 1 class per week, 1.5 hours. Lesson plans, homework, assessments, parent reports, scripted trial lessons. Everything your teacher needs to walk in and teach with confidence.'],
+    body: ['14 battle-tested programs across Coding, Robotics, and Digital Art. Ages 4 to 12+. Each covers a full academic year — 1 class per week, 1.5 hours. Lesson plans, homework, assessments, parent reports, scripted trial lessons. Everything your teacher needs to walk in and teach with confidence.'],
     points: [],
   },
   {

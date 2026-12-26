@@ -15,7 +15,7 @@ const tracks: Track[] = [
       { age: 'Ages 7–8', name: 'Coding & AI in Minecraft', slug: 'minecraft-coding-ai' },
       { age: 'Ages 9–10', name: 'Create 3D Worlds in Delightrex', slug: 'delightrex-3d-worlds' },
       { age: 'Ages 11+', name: 'Build & Code in Roblox', slug: 'roblox-build-code' },
-      { age: 'Ages 12+', name: 'Python / Unity / 3D Modeling', slug: 'python-coding' },
+      { age: 'Ages 12+', name: 'Python / Unity', slug: 'python-coding' },
     ],
   },
   {
@@ -28,7 +28,7 @@ const tracks: Track[] = [
       { age: 'Ages 7–8', name: 'Mechanical Robotics Lab', slug: 'mechanical-robotics-lab' },
       { age: 'Ages 9–10', name: 'Essential Robotics Skills', slug: 'essential-robotics-skills' },
       { age: 'Ages 11+', name: 'Robotics Prime', slug: 'robotics-prime' },
-      { age: 'Ages 12+', name: 'Physics / Arduino Robotics', slug: 'physics-in-robotics' },
+      { age: 'Ages 12+', name: 'Physics in Robotics', slug: 'physics-in-robotics' },
     ],
   },
   {
@@ -36,7 +36,6 @@ const tracks: Track[] = [
     name: 'Creativity Track',
     tone: 'accent',
     steps: [
-      { age: 'Ages 4–6', name: 'Digital Art for Kids', slug: 'digital-art-for-kids' },
       { age: 'Ages 7–8', name: 'Digital Drawing Pro', slug: 'digital-drawing-pro' },
       { age: 'Ages 11+', name: 'Digital Illustration with Procreate', slug: 'digital-illustration-procreate' },
     ],

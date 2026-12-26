@@ -32,13 +32,13 @@ export const metadata: Metadata = {
   title:
     'Afterschool STEM Curriculum: Coding & Robotics, $40/mo',
   description:
-    'Add 15+ STEM programs to your afterschool center this week. Teacher-proof lesson plans, 10-min prep, ages 4-12+. $40/month per program. No contract. Free demo lesson.',
+    'Add 14 STEM programs to your afterschool center this week. Teacher-proof lesson plans, 10-min prep, ages 4-12+. $40/month per program. No contract. Free demo lesson.',
   alternates: { canonical: '/for-afterschool-centers' },
   openGraph: {
     title:
       'Add Coding to Your Afterschool Center — Without Hiring a Coding Teacher',
     description:
-      '15+ STEM programs. Your teachers. 10 minutes of prep. $40/month. No contract. Free demo lesson.',
+      '14 STEM programs. Your teachers. 10 minutes of prep. $40/month. No contract. Free demo lesson.',
     type: 'website',
     images: ['/images/og-image.png'],
     url: '/for-afterschool-centers',
@@ -89,7 +89,7 @@ const compareRows: { label: string; cells: string[] }[] = [
   { label: 'Who teaches', cells: ['Your teachers', 'Their instructor', 'Your teachers', 'Their staff'] },
   { label: 'Prep time', cells: ['10 minutes', 'N/A', 'Varies', 'N/A'] },
   { label: 'Revenue you keep', cells: ['100% of tuition', '0–30%', 'Tuition minus SaaS fee', 'Tuition minus royalties'] },
-  { label: 'Programs', cells: ['15+ (coding, robotics, art)', '1–3', '50+ (coding focused)', 'Coding only'] },
+  { label: 'Programs', cells: ['14 (coding, robotics, art)', '1–3', '50+ (coding focused)', 'Coding only'] },
   { label: 'Age range', cells: ['4–12+', 'Varies', '5–18', '7–14'] },
   { label: 'Contract', cells: ['None — cancel anytime', 'Usually semester', 'Monthly', '10-year franchise'] },
   { label: 'Parent reports', cells: ['yes', 'Varies', 'yes', 'yes'] },
@@ -141,11 +141,11 @@ const faqs = [
   },
   {
     q: 'What if a tech-savvy parent questions the curriculum?',
-    a: 'Our curriculum is based on CODDY International — used in 150+ locations across 20+ countries with 8,600+ students. It includes real programming languages (Scratch, Python, Lua, C#, Arduino) and follows industry-standard progression. Share the program pathway with any parent — it speaks for itself.',
+    a: 'Our curriculum is based on CODDY International — used in 150+ locations across 20+ countries with 8,600+ students. It includes real programming languages (Scratch, Python, Lua, C#) and follows industry-standard progression. Share the program pathway with any parent — it speaks for itself.',
   },
   {
     q: 'I tried coding before and it failed. Why would this be different?',
-    a: 'Most coding programs fail for one of three reasons: the teacher leaves, kids get bored, or the curriculum runs out. GoCoding solves all three. Teacher-proof plans mean no single point of failure. 15+ programs across 3 tracks mean kids never run out of material. And level-up progression keeps them engaged semester after semester. That’s why retention is 95%.',
+    a: 'Most coding programs fail for one of three reasons: the teacher leaves, kids get bored, or the curriculum runs out. GoCoding solves all three. Teacher-proof plans mean no single point of failure. 14 programs across 3 tracks mean kids never run out of material. And level-up progression keeps them engaged semester after semester. That’s why retention is 95%.',
   },
   {
     q: '$40/month seems too cheap. What’s the catch?',
@@ -196,7 +196,7 @@ const threePaths = [
   {
     badge: 'Path 3',
     title: 'Add GoCoding This Week',
-    body: '15+ STEM programs. Your teachers. 10 minutes of prep. $40/month. First demo lesson free. No contract. If it doesn’t work, cancel. If it does — you just became the STEM afterschool center your families have been asking for.',
+    body: '14 STEM programs. Your teachers. 10 minutes of prep. $40/month. First demo lesson free. No contract. If it doesn’t work, cancel. If it does — you just became the STEM afterschool center your families have been asking for.',
     tone: 'accent' as const,
   },
 ];
@@ -226,7 +226,7 @@ export default function AfterschoolCentersPage() {
               Without Hiring a Single New Teacher
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-text-muted sm:text-xl">
-              15+ STEM programs your afterschool teachers deliver with 10 minutes
+              14 STEM programs your afterschool teachers deliver with 10 minutes
               of prep. No coding experience needed. $40/month per program. No
               contract.
             </p>
@@ -274,7 +274,7 @@ export default function AfterschoolCentersPage() {
           <SectionHeading
             eyebrow="The solution"
             title="A STEM program library your teachers deliver in-house"
-            description="GoCoding gives you 15+ ready-to-teach STEM programs across coding, robotics, and digital art. Ages 4 to 12+. Each program includes 36+ lesson plans — scripted minute by minute — so any afterschool teacher delivers professional classes with just 10 minutes of prep."
+            description="GoCoding gives you 14 ready-to-teach STEM programs across coding, robotics, and digital art. Ages 4 to 12+. Each program includes 36+ lesson plans — scripted minute by minute — so any afterschool teacher delivers professional classes with just 10 minutes of prep."
           />
         </div>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
@@ -355,13 +355,13 @@ export default function AfterschoolCentersPage() {
         <div className="reveal max-w-3xl">
           <SectionHeading
             eyebrow="The pathway"
-            title="15+ programs. Three tracks. Ages 4 to 12+."
+            title="14 programs. Three tracks. Ages 4 to 12+."
             description="Kids never outgrow your program — every year there's a new level to move up to."
           />
         </div>
         <div className="reveal mt-10">
           <ProgramPathway
-            highlight={['minecraft-coding-ai', 'smart-robotics-kids', 'digital-art-for-kids']}
+            highlight={['minecraft-coding-ai', 'smart-robotics-kids']}
           />
         </div>
       </Section>
