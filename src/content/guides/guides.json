@@ -32,11 +32,23 @@
       {
         "heading": "The math for a first group",
         "table": {
-          "head": ["Line", "Per month"],
+          "head": [
+            "Line",
+            "Per month"
+          ],
           "rows": [
-            ["5 students × $150", "$750"],
-            ["Curriculum license", "−$40"],
-            ["Left before teacher pay", "$710"]
+            [
+              "5 students × $150",
+              "$750"
+            ],
+            [
+              "Curriculum license",
+              "−$40"
+            ],
+            [
+              "Left before teacher pay",
+              "$710"
+            ]
           ]
         },
         "paragraphs": [
@@ -74,13 +86,37 @@
       {
         "heading": "Five options side by side",
         "table": {
-          "head": ["Option", "Published price", "How you pay"],
+          "head": [
+            "Option",
+            "Published price",
+            "How you pay"
+          ],
           "rows": [
-            ["GoCoding (that's us)", "$40/month per program = $480/year", "Flat. Any number of students."],
-            ["Tynker for Schools", "$20 per student or $3,600 per school (elementary plan)", "Per student or per school"],
-            ["Mastery Coding, CS Foundations", "$1,995 for 30 seats, 1 year", "Per seat, renews yearly"],
-            ["Write it yourself", "$5,000–$15,000 at $50–$150/hour for 100+ hours", "Once, plus updates"],
-            ["Code Ninjas franchise", "$174,750–$298,250 to open, plus 8% royalty", "Upfront plus a share of sales"]
+            [
+              "GoCoding (that's us)",
+              "$40/month per program = $480/year",
+              "Flat. Any number of students."
+            ],
+            [
+              "Tynker for Schools",
+              "$20 per student or $3,600 per school (elementary plan)",
+              "Per student or per school"
+            ],
+            [
+              "Mastery Coding, CS Foundations",
+              "$1,995 for 30 seats, 1 year",
+              "Per seat, renews yearly"
+            ],
+            [
+              "Write it yourself",
+              "$5,000–$15,000 at $50–$150/hour for 100+ hours",
+              "Once, plus updates"
+            ],
+            [
+              "Code Ninjas franchise",
+              "$174,750–$298,250 to open, plus 8% royalty",
+              "Upfront plus a share of sales"
+            ]
           ]
         },
         "paragraphs": [
@@ -121,9 +157,18 @@
       }
     ],
     "sources": [
-      { "label": "Tynker, Elementary School Plan", "url": "https://camps.tynker.com/elementary-school/coding-curriculum" },
-      { "label": "PCS Edventures, Computer Science Foundations", "url": "https://edventures.com/products/computer-science-foundations" },
-      { "label": "1851 Franchise, Code Ninjas costs (2025 FDD)", "url": "https://1851franchise.com/franchise-deep-dive-code-ninjas-franchise-costs-fees-profit-and-data-2721825" }
+      {
+        "label": "Tynker, Elementary School Plan",
+        "url": "https://camps.tynker.com/elementary-school/coding-curriculum"
+      },
+      {
+        "label": "PCS Edventures, Computer Science Foundations",
+        "url": "https://edventures.com/products/computer-science-foundations"
+      },
+      {
+        "label": "1851 Franchise, Code Ninjas costs (2025 FDD)",
+        "url": "https://1851franchise.com/franchise-deep-dive-code-ninjas-franchise-costs-fees-profit-and-data-2721825"
+      }
     ]
   },
   {
@@ -167,15 +212,39 @@
       {
         "heading": "Our own answers",
         "table": {
-          "head": ["Question", "GoCoding"],
+          "head": [
+            "Question",
+            "GoCoding"
+          ],
           "rows": [
-            ["Yearly cost", "$480 per program ($40/month)"],
-            ["Per-student fee", "None"],
-            ["Contract", "None. Month to month."],
-            ["Teacher prep", "10 minutes per lesson"],
-            ["Lessons included", "36+, one school year"],
-            ["Not included", "Laptops or tablets; robotics kits ($70–$350)"],
-            ["Try first", "One complete demo lesson, free"]
+            [
+              "Yearly cost",
+              "$480 per program ($40/month)"
+            ],
+            [
+              "Per-student fee",
+              "None"
+            ],
+            [
+              "Contract",
+              "None. Month to month."
+            ],
+            [
+              "Teacher prep",
+              "10 minutes per lesson"
+            ],
+            [
+              "Lessons included",
+              "36+, one school year"
+            ],
+            [
+              "Not included",
+              "Laptops or tablets; robotics kits ($70–$350)"
+            ],
+            [
+              "Try first",
+              "One complete demo lesson, free"
+            ]
           ]
         }
       }
@@ -191,7 +260,328 @@
       }
     ],
     "sources": [
-      { "label": "K-12 Dive on the America After 3PM STEM report", "url": "https://www.k12dive.com/news/stem-in-after-school-programs-sees-extraordinary-growth/829309/" }
+      {
+        "label": "K-12 Dive on the America After 3PM STEM report",
+        "url": "https://www.k12dive.com/news/stem-in-after-school-programs-sees-extraordinary-growth/829309/"
+      }
     ]
+  },
+  {
+    "slug": "robotics-class-cost",
+    "title": "How Much Does It Cost to Add Robotics Classes?",
+    "description": "Kit prices by age, the full startup cost for a group of 6, and how many months it takes to earn it back.",
+    "updated": "2026-12-26",
+    "answer": "Adding a robotics class costs about $490 to $940 to start for a group of 6 with $150 kits: $450 if kids share a kit in pairs, $900 if each child has one, plus a $40/month curriculum license. At $150 per child per month, the kits can pay for themselves in the first or second month.",
+    "sections": [
+      {
+        "heading": "Kit prices by age",
+        "table": {
+          "head": [
+            "Age",
+            "Class",
+            "Kit price (about)"
+          ],
+          "rows": [
+            [
+              "4–5",
+              "First robots, no screens",
+              "$70–$100"
+            ],
+            [
+              "6",
+              "Simple robots with sensors",
+              "$80–$150"
+            ],
+            [
+              "7–8",
+              "Gears, levers, and motors",
+              "$100–$200"
+            ],
+            [
+              "9–10",
+              "Sensors and self-driving robots",
+              "$150–$250"
+            ],
+            [
+              "11+",
+              "Advanced builds",
+              "$200–$350"
+            ],
+            [
+              "12+",
+              "Arduino and circuits",
+              "$70–$150"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "These are the kit ranges for our own robotics programs. You buy kits from any supplier. We do not sell them, so check today's price before you order."
+        ]
+      },
+      {
+        "heading": "The math for one group of 6",
+        "table": {
+          "head": [
+            "Line",
+            "Kids share in pairs",
+            "One kit per child"
+          ],
+          "rows": [
+            [
+              "Kits at $150 each",
+              "$450 (3 kits)",
+              "$900 (6 kits)"
+            ],
+            [
+              "Income: 6 × $150 a month",
+              "$900",
+              "$900"
+            ],
+            [
+              "Teacher: 6 hours × $25",
+              "−$150",
+              "−$150"
+            ],
+            [
+              "Curriculum license",
+              "−$40",
+              "−$40"
+            ],
+            [
+              "Left each month",
+              "$710",
+              "$710"
+            ],
+            [
+              "Months to earn back the kits",
+              "1",
+              "2"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. It assumes one 1.5-hour class a week and a room you already have. Put your own numbers into our free profit calculator."
+        ]
+      },
+      {
+        "heading": "How to spend less at the start",
+        "list": [
+          "Run one trial lesson before you buy a full set. Buy one or two kits, not six.",
+          "Ask if two kids can share a kit in that course. Pairs cut the kit cost in half.",
+          "Start with one age group. Each age needs different kits.",
+          "Keep kits at the center. The next group uses the same ones.",
+          "Ask your supplier about spare parts. Small pieces get lost."
+        ]
+      },
+      {
+        "heading": "Robotics or coding first?",
+        "paragraphs": [
+          "Start with coding if you already have laptops or tablets. There is nothing else to buy.",
+          "Start with robotics if most of your kids are 4 to 8, or if parents ask for less screen time. Young kids learn well with something they can hold."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need an engineer to teach robotics to kids?",
+        "a": "Not for beginner classes. If each lesson is scripted, a teacher who is good with kids can build the project once, then guide the room."
+      },
+      {
+        "q": "Can the same robotics kits be used for more than one group?",
+        "a": "Yes. Kits stay at your center, so a second group at the same level can use the same set on another day. Plan a small budget for lost parts."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "stem-classes-by-age",
+    "title": "Which STEM Class to Offer at Each Age: 4 to 12+",
+    "description": "A simple age-by-age table: what kids can do, which class fits, and what you need to buy.",
+    "updated": "2026-12-26",
+    "answer": "Match the class to the age you already have most of. Ages 4–5 do best with screen-free robots and digital drawing. Ages 5–6 can start block coding. Ages 7–8 are ready for Minecraft coding and mechanical robots, 9–10 for 3D worlds, 11+ for Roblox, and 12+ for Python, Unity, or Arduino.",
+    "sections": [
+      {
+        "heading": "The table",
+        "table": {
+          "head": [
+            "Age",
+            "Coding",
+            "Robotics",
+            "Digital art"
+          ],
+          "rows": [
+            [
+              "4–5",
+              "—",
+              "First robots, no screens",
+              "Digital art for kids"
+            ],
+            [
+              "5–6",
+              "Block coding: ScratchJr and Tynker",
+              "Simple robots (age 6)",
+              "Digital art for kids"
+            ],
+            [
+              "7–8",
+              "Coding and AI in Minecraft",
+              "Mechanical robots",
+              "Digital drawing"
+            ],
+            [
+              "9–10",
+              "3D worlds",
+              "Sensors and self-driving robots",
+              "—"
+            ],
+            [
+              "11+",
+              "Roblox games",
+              "Advanced robots",
+              "Illustration in Procreate"
+            ],
+            [
+              "12+",
+              "Python, Unity, 3D modeling",
+              "Arduino, physics in robotics",
+              "—"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is the order of our own programs. Other providers split ages a little differently, but the path is similar: hands first, then blocks, then real code."
+        ]
+      },
+      {
+        "heading": "How to pick your first class",
+        "list": [
+          "Count your current students by age. The biggest group is your first class.",
+          "Check what you own. Laptops or tablets point to coding. No devices points to robotics for young kids.",
+          "Pick one class from the table. One, not three.",
+          "Run a free trial lesson with families you already have."
+        ]
+      },
+      {
+        "heading": "Can you mix ages?",
+        "paragraphs": [
+          "One or two years apart is fine. A 7-year-old and an 11-year-old in one group is hard: one is lost or the other is bored. If you have only a few kids of each age, open one group for the bigger age and start a waiting list for the other."
+        ]
+      },
+      {
+        "heading": "Why the next step matters",
+        "paragraphs": [
+          "A child who finishes one class needs a clear next one. Without it, the family leaves in June. Show parents the whole path on day one: this year Minecraft, next year 3D worlds, then Roblox.",
+          "One child who stays a second year at $150 a month is worth $1,800 more to your center."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best age to start coding classes?",
+        "a": "Kids can start block coding at about 5 or 6, when they can follow picture steps. Text coding such as Python fits better from about 12."
+      },
+      {
+        "q": "What STEM class works for 4-year-olds?",
+        "a": "Screen-free robots and simple digital drawing. Both let kids learn order, cause, and effect without reading."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "fill-first-coding-class",
+    "title": "How to Fill Your First Coding Class With Families You Already Have",
+    "description": "A 2-week plan with messages you can copy. No ads needed to get your first 5 students.",
+    "updated": "2026-12-26",
+    "answer": "To fill a first coding class, start with families you already teach. Invite them to one free trial lesson, let each child show a parent what they made, and offer a spot that same day. You need 5 families to open a group, so invite at least 15 to 20.",
+    "sections": [
+      {
+        "heading": "The 2-week plan",
+        "list": [
+          "Day 1: pick one age group, one class, and one date for the trial lesson.",
+          "Day 2: message the parents of every child that age. Use the text below.",
+          "Day 5: talk to parents at pickup. A 20-second chat works better than a flyer.",
+          "Day 8: send a reminder with the number of spots left. Use the real number.",
+          "Day 10: run the trial lesson. Kids finish with a small game or animation.",
+          "Last 10 minutes: parents come in and each child shows their work.",
+          "Same day: offer the class, the price, and the start date. Follow up the next morning."
+        ]
+      },
+      {
+        "heading": "Messages you can copy",
+        "paragraphs": [
+          "Invitation: “Hi [parent name]! We are opening a coding class for ages 7–8. [Child] can try the first lesson free on [date] at [time]. They will build a small game and show it to you at the end. We have [number] spots. Should I save one?”",
+          "Reminder: “Hi [parent name], the free coding lesson is this [day] at [time]. [Number] spots are left. Would [child] like one?”",
+          "After the lesson: “[Child] did great today and built [project]. The class starts [date], once a week, $150 a month. Would you like me to hold a spot until [date]?”"
+        ]
+      },
+      {
+        "heading": "What to say when parents ask",
+        "table": {
+          "head": [
+            "Parent asks",
+            "Simple answer"
+          ],
+          "rows": [
+            [
+              "Is my child too young?",
+              "Show the class for that age and let them try it free."
+            ],
+            [
+              "Isn't this more screen time?",
+              "They make things here. Ask your child to show you what they built today."
+            ],
+            [
+              "Is the teacher a programmer?",
+              "Every lesson follows a clear plan. Our teacher is great with kids."
+            ],
+            [
+              "Why this price?",
+              "It is one class a week for a full month, with projects and progress reports."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The math",
+        "table": {
+          "head": [
+            "Step",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Families invited",
+              "20"
+            ],
+            [
+              "Kids at the trial lesson",
+              "10"
+            ],
+            [
+              "Kids who sign up",
+              "5"
+            ],
+            [
+              "New income at $150 each",
+              "$750 a month"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. If fewer families come, invite brothers, sisters, and friends before you pay for ads."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many students do I need to open a coding class?",
+        "a": "Five is a good start. At $150 a month each, that is $750 a month before teacher pay and a $40 license."
+      },
+      {
+        "q": "Should the trial lesson be free?",
+        "a": "Yes, for families you already have. The cost is about 90 minutes of teacher time, and parents see a result before they pay."
+      }
+    ],
+    "sources": []
   }
 ]

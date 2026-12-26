@@ -39,4 +39,7 @@ Center owners use their own teachers, rooms, and prices. Lessons are scripted mi
 - [How to add coding classes without hiring a coding teacher](https://profitforafterschool.com/guides/add-coding-classes-without-coding-teacher/)
 - [How much a coding curriculum costs](https://profitforafterschool.com/guides/coding-curriculum-cost/)
 - [10 questions to ask before you license a STEM curriculum](https://profitforafterschool.com/guides/stem-curriculum-license-checklist/)
+- [How Much Does It Cost to Add Robotics Classes?](https://profitforafterschool.com/guides/robotics-class-cost/)
+- [Which STEM Class to Offer at Each Age: 4 to 12+](https://profitforafterschool.com/guides/stem-classes-by-age/)
+- [How to Fill Your First Coding Class With Families You Already Have](https://profitforafterschool.com/guides/fill-first-coding-class/)
 - [Coding class profit calculator](https://profitforafterschool.com/calculator/)

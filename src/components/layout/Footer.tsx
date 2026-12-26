@@ -47,6 +47,15 @@ export default function Footer() {
               Part of the GoCoding network — gocoding.tech
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
+            <a
+              href="https://www.linkedin.com/company/gocoding-afterschool/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 flex w-fit items-center gap-1 text-sm font-semibold text-cyan hover:underline"
+            >
+              LinkedIn
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
           </div>
           {cols.map((col) => (
             <div key={col.heading}>

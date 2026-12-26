@@ -15,7 +15,8 @@ export const organizationSchema = {
       '@id': ORG_ID,
       name: 'GoCoding',
       url: `${SITE_URL}/`,
-      logo: `${SITE_URL}/images/og-image.png`,
+      logo: `${SITE_URL}/images/logo.png`,
+      sameAs: ['https://www.linkedin.com/company/gocoding-afterschool/'],
       description:
         'Licensed STEM curriculum (coding, robotics, digital art) for independent afterschool and tutoring centers.',
     },

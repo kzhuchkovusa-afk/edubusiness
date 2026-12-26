@@ -53,6 +53,8 @@ export function generateMetadata({ params }: Props): Metadata {
 export default function GuidePage({ params }: Props) {
   const g = guides.find((x) => x.slug === params.slug);
   if (!g) notFound();
+  const at = guides.indexOf(g);
+  const next = [1, 2].map((i) => guides[(at + i) % guides.length]);
   const updated = new Date(g.updated).toLocaleDateString('en-US', {
     dateStyle: 'long',
     timeZone: 'UTC',
@@ -148,6 +150,24 @@ export default function GuidePage({ params }: Props) {
             </ul>
           </section>
         )}
+
+        <section className="mt-10">
+          <h2 className="text-2xl font-bold">Read next</h2>
+          <ul className="mt-4 space-y-2 text-[17px]">
+            {next.map((n) => (
+              <li key={n.slug}>
+                <Link href={`/guides/${n.slug}`} className="text-cyan hover:underline">
+                  {n.title}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/calculator" className="text-cyan hover:underline">
+                Coding class profit calculator
+              </Link>
+            </li>
+          </ul>
+        </section>
 
         <div className="mt-12 rounded-2xl border border-border bg-surface p-7 text-center">
           <p className="text-xl font-bold">Test it with your own kids first.</p>
