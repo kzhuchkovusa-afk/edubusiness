@@ -33,7 +33,7 @@ const values: Value[] = [
     tone: 'primary',
     paragraphs: [
       "Affordable doesn't mean cheap. It means fair.",
-      'A single mom running a tutoring center in Queens shouldn’t need $350,000 to offer coding. A retired teacher starting an afterschool program in a church basement shouldn’t need venture capital to compete with Code Ninjas.',
+      'A single mom running a tutoring center in Queens shouldn’t need $175,000 to offer coding. A retired teacher starting an afterschool program in a church basement shouldn’t need venture capital to compete with Code Ninjas.',
       "$40/month is a number where the answer is always 'yes.' Where the risk is zero. Where one student — just one — covers the entire cost on day one.",
       "We didn't price this at $40 because we couldn't charge more. We priced it at $40 because we want every independent center in America to say yes without thinking twice.",
     ],
@@ -164,8 +164,8 @@ export default function AboutPage() {
               franchise. For $40/month.
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-text-muted sm:text-xl">
-              Not <s className="text-text-muted/70">$350,000</s>. Not{' '}
-              <s className="text-text-muted/70">$120,000</s>. Not even{' '}
+              Not <s className="text-text-muted/70">$298,000</s>. Not{' '}
+              <s className="text-text-muted/70">$175,000</s>. Not even{' '}
               <s className="text-text-muted/70">$1,000</s>.{' '}
               <span className="font-extrabold text-accent">$40.</span>{' '}
               {"That's the hill we're willing to die on."}

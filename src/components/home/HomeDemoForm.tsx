@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import PrivacyNote from '@/components/shared/PrivacyNote';
+import { trackLead } from '@/lib/track';
 import { ArrowRight } from 'lucide-react';
 
 const FORM_NAME = 'homepage-demo';
@@ -37,6 +38,7 @@ export default function HomeDemoForm({
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setState('submitted');
+      trackLead(FORM_NAME);
       form.reset();
     } catch {
       setState('error');

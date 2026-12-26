@@ -85,7 +85,7 @@ const compareHeaders = [
   'Code Ninjas Franchise',
 ];
 const compareRows: { label: string; cells: string[] }[] = [
-  { label: 'Cost', cells: ['$40/mo per program (flat)', '$15–25/student/session', '$19.99/student/mo', '$175K–298K + royalties'] },
+  { label: 'Cost', cells: ['$40/mo per program (flat)', '$15–25/student/session', '$19.99/student/mo', '$175K–$298K + royalties'] },
   { label: 'Who teaches', cells: ['Your teachers', 'Their instructor', 'Your teachers', 'Their staff'] },
   { label: 'Prep time', cells: ['10 minutes', 'N/A', 'Varies', 'N/A'] },
   { label: 'Revenue you keep', cells: ['100% of tuition', '0–30%', 'Tuition minus SaaS fee', 'Tuition minus royalties'] },

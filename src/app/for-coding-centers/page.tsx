@@ -128,7 +128,7 @@ const compareHeaders = [
 const compareRows = [
   {
     label: 'Cost',
-    cells: ['$0 + teacher salary', '$120K–$350K + 8% royalty', '$25–$50/student/year', '$40/month flat'],
+    cells: ['$0 + teacher salary', '$175K–$298K + 8% royalty', '$25–$50/student/year', '$40/month flat'],
   },
   {
     label: 'Teacher dependency',
@@ -279,7 +279,7 @@ const benefitColumns = [
     points: [
       '8-level roadmap: show it on consultations. Parents frame level-up certificates.',
       'Project-based: kids demo "the game I built" → parents see value → they renew',
-      'Compete with Code Ninjas on product — at 0.01% of franchise cost',
+      'Compete with Code Ninjas on product — at a small part of the franchise cost',
     ],
   },
   {

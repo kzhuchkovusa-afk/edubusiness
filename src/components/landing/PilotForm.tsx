@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Button from '@/components/shared/Button';
 import PrivacyNote from '@/components/shared/PrivacyNote';
+import { trackLead } from '@/lib/track';
 import { Send } from 'lucide-react';
 
 const FORM_NAME = 'korean-pilot';
@@ -34,6 +35,7 @@ export default function PilotForm() {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setState('submitted');
+      trackLead(FORM_NAME);
       form.reset();
     } catch {
       setState('error');

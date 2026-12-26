@@ -61,12 +61,12 @@ const scenarios = [
     ],
     profit: '$710',
     stats: [
-      { label: 'Annual profit', value: '$8,520' },
+      { label: 'Per year', value: '$8,520' },
       { label: 'License / year', value: '$480' },
-      { label: 'ROI', value: '1,675%' },
+      { label: 'Return on license', value: '1,675%' },
     ],
     takeaway:
-      'Your license pays for itself with the first student on day one. Students 2–5 are pure profit.',
+      'Your license pays for itself with the first student on day one. Students 2–5 pay your teacher and your center.',
   },
   {
     tag: 'Typical center',
@@ -79,9 +79,9 @@ const scenarios = [
     ],
     profit: '$2,760',
     stats: [
-      { label: 'Annual profit', value: '$33,120' },
+      { label: 'Per year', value: '$33,120' },
       { label: 'License / year', value: '$480' },
-      { label: 'ROI', value: '6,800%' },
+      { label: 'Return on license', value: '6,800%' },
     ],
     takeaway: 'One program fills two time slots with zero additional rent.',
   },
@@ -96,9 +96,9 @@ const scenarios = [
     ],
     profit: '$5,130',
     stats: [
-      { label: 'Annual profit', value: '$61,560' },
+      { label: 'Per year', value: '$61,560' },
       { label: 'Licenses / year', value: '$1,440' },
-      { label: 'ROI', value: '4,175%' },
+      { label: 'Return on license', value: '4,175%' },
     ],
     takeaway:
       'Three programs. Same rooms. Same admin. $5K/month in new revenue.',
@@ -116,7 +116,7 @@ const compareHeaders = [
 const compareRows: { label: string; cells: string[] }[] = [
   {
     label: 'Annual cost (20 students)',
-    cells: ['$480', '$4,798', '$2,500+', '$120K–$350K', '$5K–$15K + time'],
+    cells: ['$480', '$4,798', '$2,500+', '$175K–$298K', '$5K–$15K + time'],
   },
   {
     label: 'Pricing model',
@@ -237,7 +237,7 @@ const faqs = [
   },
   {
     q: 'Why is it so cheap? What is the catch?',
-    a: 'No catch. We keep costs low because the curriculum is already created and proven across 500+ students; we have no franchise infrastructure, territory fees, or sales teams to support; and we believe independent centers should not need $350K to compete with Code Ninjas. Our margin comes from volume — thousands of centers, not high per-center fees.',
+    a: 'No catch. We keep costs low because the curriculum is already created and proven across 500+ students; we have no franchise infrastructure, territory fees, or sales teams to support; and we believe independent centers should not need $175K to compete with Code Ninjas. Our margin comes from volume — thousands of centers, not high per-center fees.',
   },
   {
     q: 'What about robotics kits?',
@@ -262,10 +262,10 @@ const faqs = [
 ];
 
 const scenarioNote =
-  'These are not projections. At 95% monthly retention and a 2.5-year average student lifetime, this is what centers in our network actually see. And remember — your teacher preps in 10 minutes. This is not a second job. It is a revenue stream that runs on autopilot.';
+  'These are examples, not promises. Your price and group size may differ. Subtract what you pay your teacher, and rent if you add a room. The profit calculator does that math for you. Your teacher preps in 10 minutes per lesson.';
 
 const compareNote =
-  'The closest direct competitor (Brite) charges $19.99 per student per month. With 20 students, that is $4,798/year vs GoCoding’s $480/year — 10× more expensive for a comparable product, without marketing materials, without a scripted trial lesson, and without parent report templates. Franchise alternatives start at $120,000+ and take 8% of your revenue forever. We are not the cheapest because we cut corners — we are the cheapest because we believe every independent center deserves proven STEM curriculum, not just the ones who can write a $350,000 check.';
+  'The closest direct competitor (Brite) charges $19.99 per student per month. With 20 students, that is $4,798/year vs GoCoding’s $480/year — 10× more expensive for a comparable product, without marketing materials, without a scripted trial lesson, and without parent report templates. Franchise alternatives start at about $175,000 and take 8% of your revenue forever. We are not the cheapest because we cut corners — we are the cheapest because we believe every independent center deserves proven STEM curriculum, not just the ones who can write a $175,000 check.';
 
 function CompareCell({ value, go }: { value: string; go?: boolean }) {
   if (value === 'yes') {
@@ -438,7 +438,7 @@ export default function PricingPage() {
 
               <div className="mt-4 rounded-xl bg-accent/[0.08] px-4 py-3 text-center">
                 <div className="text-xs font-bold uppercase tracking-wider text-text-muted">
-                  Monthly profit
+                  Left before teacher pay
                 </div>
                 <div className="font-mono text-3xl font-extrabold text-accent">
                   {s.profit}

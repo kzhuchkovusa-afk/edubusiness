@@ -149,8 +149,15 @@ export default function PrivacyPage() {
 
         <Block title="Cookies and tracking">
           <p>
-            This website does not set cookies and does not use analytics or
-            advertising trackers.
+            This website does not set cookies and does not use advertising
+            trackers.
+          </p>
+          <p>
+            We count visits with our own simple counter. For each page view it
+            saves the page, the time, the country, whether the screen is
+            phone-size, which website sent you here, and whether a form was
+            sent. It does not save your IP address, your name, or anything that
+            identifies you, and we do not share these counts with advertisers.
           </p>
         </Block>
 

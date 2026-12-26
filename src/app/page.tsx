@@ -470,7 +470,7 @@ export default function HomePage() {
               </Button>
             </div>
             <p className="mt-6 rounded-2xl border border-flame/20 bg-flame/10 px-5 py-4 text-sm text-flame">
-              💡 A Code Ninjas franchise costs $120K–$350K. This is $40/month —
+              💡 A Code Ninjas franchise costs $175K–$298K. This is $40/month —
               the same answer to &ldquo;Do you teach coding?&rdquo;
             </p>
           </div>

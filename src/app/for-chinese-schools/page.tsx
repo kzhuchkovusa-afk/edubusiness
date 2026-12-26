@@ -53,7 +53,7 @@ const proof = [
 
 const compareHeaders = ['GoCoding', 'Brite', 'Code.org (free)', 'Code Ninjas'];
 const compareRows: { label: string; cells: string[] }[] = [
-  { label: 'Price', cells: ['$40/mo per program', '$20/student/mo', 'Free', '$120K–350K franchise'] },
+  { label: 'Price', cells: ['$40/mo per program', '$20/student/mo', 'Free', '$175K–$298K franchise'] },
   { label: 'Cost at 50 students', cells: ['$40/mo', '$1,000/mo', '$0', '$300+/mo + royalties'] },
   { label: 'Scripted lesson plans', cells: ['Minute-by-minute', 'Template-based', 'no', 'Franchise scripts'] },
   { label: 'Parent reports', cells: ['yes', 'yes', 'no', 'yes'] },

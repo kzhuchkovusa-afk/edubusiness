@@ -80,7 +80,7 @@ const compareHeaders = [
   'Code Ninjas Franchise',
 ];
 const compareRows: { label: string; cells: string[] }[] = [
-  { label: 'Price', cells: ['$40/mo flat', '$20/student/mo', 'Free', '$50/hr', '$120K–350K'] },
+  { label: 'Price', cells: ['$40/mo flat', '$20/student/mo', 'Free', '$50/hr', '$175K–$298K'] },
   {
     label: 'Cost at 50 students',
     cells: ['$40/mo', '$1,000/mo', '$0', '$800/mo', '$300+/mo + royalties'],
@@ -419,10 +419,6 @@ export default function SpanishSchoolsPage() {
               the trend is real.
             </p>
           </div>
-        </div>
-        <div className="reveal mt-4 rounded-2xl border border-dashed border-border bg-bg p-6 text-center text-sm text-text-muted">
-          Testimonial coming soon — space reserved for our first Spanish school
-          client.
         </div>
       </Section>
 

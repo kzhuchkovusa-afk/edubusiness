@@ -217,18 +217,6 @@ export default function KoreanSchoolsPage() {
         </div>
       </Section>
 
-      {/* Endorsement placeholder */}
-      <Section>
-        <div className="reveal mx-auto max-w-3xl rounded-2xl border border-dashed border-border bg-bg p-6 text-center">
-          <div className="text-xs font-semibold uppercase tracking-wider text-text-muted">
-            Endorsement
-          </div>
-          <p className="mt-2 text-[15px] text-text-muted">
-            Recommended by your NAKS regional chapter — endorsement coming soon.
-          </p>
-        </div>
-      </Section>
-
       {/* Pilot application form */}
       <section
         id="pilot-application"

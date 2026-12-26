@@ -10,6 +10,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import StickyCTA from '@/components/layout/StickyCTA';
 import RevealScript from '@/components/shared/RevealScript';
+import VisitCounter from '@/components/shared/VisitCounter';
 import JsonLd from '@/components/shared/JsonLd';
 import { organizationSchema } from '@/lib/schema';
 import { SITE_URL } from '@/lib/site';
@@ -95,6 +96,7 @@ export default function RootLayout({
         <Footer />
         <StickyCTA />
         <RevealScript />
+        <VisitCounter />
       </body>
     </html>
   );
