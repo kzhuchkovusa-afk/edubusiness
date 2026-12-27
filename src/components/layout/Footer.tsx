@@ -48,6 +48,15 @@ export default function Footer() {
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
             <a
+              href="https://alexkey.tech/trial-lessons?utm_source=profitforafterschool&utm_medium=site&utm_campaign=footer"
+              target="_blank"
+              rel="noopener"
+              className="mt-2 flex w-fit items-center gap-1 text-sm font-semibold text-cyan hover:underline"
+            >
+              Free trial lessons at alexkey.tech
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+            <a
               href="https://www.linkedin.com/company/gocoding-afterschool/"
               target="_blank"
               rel="noopener noreferrer"

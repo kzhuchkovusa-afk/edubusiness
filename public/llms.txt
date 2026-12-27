@@ -35,6 +35,7 @@ Center owners use their own teachers, rooms, and prices. Lessons are scripted mi
 - [For language schools](https://profitforafterschool.com/for-language-schools/)
 - [About](https://profitforafterschool.com/about/)
 - [Get a free demo lesson](https://profitforafterschool.com/contact/?demo=true)
+- [Five free trial lessons for teachers: Minecraft, Python, Roblox, 3D, robotics](https://alexkey.tech/trial-lessons)
 
 ## Guides
 - [How to add coding classes without hiring a coding teacher](https://profitforafterschool.com/guides/add-coding-classes-without-coding-teacher/)
