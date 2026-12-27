@@ -11,7 +11,7 @@ import BestPriceGuarantee from '@/components/shared/BestPriceGuarantee';
 import {
   ArrowRight,
   Check,
-  Coffee,
+  Users,
   Minus,
   ShieldCheck,
   Sparkles,
@@ -168,10 +168,6 @@ const compareRows: { label: string; cells: string[] }[] = [
     label: 'Hours of content per year',
     cells: ['36+', 'Varies', 'Varies', 'Varies', 'However many you write'],
   },
-  {
-    label: 'Price per lesson plan',
-    cells: ['Under $1.70', '~$11/student', '~$5/student', 'N/A', 'Your hourly rate'],
-  },
 ];
 
 const timeline = [
@@ -307,8 +303,8 @@ export default function PricingPage() {
               Every material. No setup fee. No royalty. No contract.
             </p>
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-sm font-semibold shadow-card">
-              <Coffee className="h-4 w-4 text-warning" />
-              That is under $1.70 per core lesson plan. Less than a coffee.
+              <Users className="h-4 w-4 text-warning" />
+              About $7 per child a month with 6 kids
             </p>
             <div className="mt-7 flex justify-center">
               <Button href={DEMO_HREF} size="lg">
@@ -365,7 +361,7 @@ export default function PricingPage() {
 
         <div className="reveal mt-8 rounded-2xl border border-border bg-surface p-6 shadow-card sm:p-8">
           <h3 className="text-lg font-bold">
-            Let us count what $40 actually gets you
+            Let us count what one program gets you
           </h3>
           <p className="mt-3 text-[15px] text-text-muted">
             24–35 core lesson plans × 1.5 hours = 36+ hours of structured
@@ -378,9 +374,9 @@ export default function PricingPage() {
           </p>
           <div className="mt-5 grid gap-4 sm:grid-cols-3">
             {[
-              { v: '$0.40', l: 'per document' },
-              { v: 'Under $1.70', l: 'per core lesson plan' },
-              { v: 'Under $1.20', l: 'per hour of content' },
+              { v: '$480', l: 'a year per program' },
+              { v: 'About $7', l: 'per child a month, with 6 kids' },
+              { v: '$0', l: 'extra when more kids join' },
             ].map((x) => (
               <div
                 key={x.l}
@@ -393,9 +389,6 @@ export default function PricingPage() {
               </div>
             ))}
           </div>
-          <p className="mt-4 text-sm text-text-muted">
-            You pay more for a single worksheet on Teachers Pay Teachers.
-          </p>
         </div>
       </Section>
 
@@ -742,7 +735,7 @@ export default function PricingPage() {
         <Container>
           <div className="reveal mx-auto max-w-2xl rounded-3xl bg-primary p-10 text-center text-white shadow-card sm:p-14">
             <h2 className="text-3xl font-extrabold sm:text-4xl">
-              $40/month. 36+ hours of content. Under $1.70 per core lesson.
+              $40/month. 36+ hours of content. About $7 per child with 6 kids.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-white/85">
               Try one lesson free. Your teacher runs it this week. If it works,
