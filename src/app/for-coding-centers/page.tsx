@@ -28,15 +28,16 @@ const ZOOM_HREF = '/contact';
 const DEMO_HREF = '/contact?demo=true';
 
 export const metadata: Metadata = {
-  title: 'Upgrade Your Coding Program · Teacher-Proof STEM Curriculum · GoCoding',
+  title: 'Teacher-Proof Curriculum for Coding Centers',
   description:
-    'Your coding program depends on one teacher. Replace the homemade with 15 professional programs, ages 4–13. $40/month. Free demo lesson.',
+    'Your coding program depends on one teacher. Replace the homemade with 14 professional programs, ages 4–13. $40/month. Free demo lesson.',
   alternates: { canonical: '/for-coding-centers' },
   openGraph: {
     title: 'Upgrade Your Coding Program · GoCoding',
     description:
       'Teacher-proof STEM curriculum for afterschool centers. $40/month.',
     type: 'website',
+    images: ['/images/og-image.png'],
     url: '/for-coding-centers',
   },
 };
@@ -127,7 +128,7 @@ const compareHeaders = [
 const compareRows = [
   {
     label: 'Cost',
-    cells: ['$0 + teacher salary', '$120K–$350K + 8% royalty', '$25–$50/student/year', '$40/month flat'],
+    cells: ['$0 + teacher salary', '$175K–$298K + 8% royalty', '$25–$50/student/year', '$40/month flat'],
   },
   {
     label: 'Teacher dependency',
@@ -187,7 +188,6 @@ const tracks: Track[] = [
       { age: 'Ages 9–10', name: 'Essential Skills', sub: 'Core Robotics' },
       { age: 'Ages 11+', name: 'Robotics Prime', sub: 'Advanced Build' },
       { age: 'Ages 12+', name: 'Physics + Eng', sub: 'Applied Robotics' },
-      { age: 'Ages 12+', name: 'Arduino', sub: 'Real Hardware' },
     ],
   },
   {
@@ -195,7 +195,6 @@ const tracks: Track[] = [
     name: 'Creativity Track',
     tone: 'accent',
     steps: [
-      { age: 'Ages 4–6', name: 'Digital Art', sub: 'First Creations' },
       { age: 'Ages 7–8', name: 'Drawing Pro', sub: 'Digital Drawing' },
       { age: 'Ages 11+', name: 'Procreate', sub: 'Illustration' },
     ],
@@ -218,7 +217,7 @@ const includedLeft = {
   items: [
     'Full coding or robotics curriculum (your choice)',
     'Age groups: 4–6, 7–9, 10–13',
-    '36+ lessons covering the full academic year',
+    '24–35 core lessons plus extras for the academic year',
     'Minute-by-minute lesson plans',
     'Student worksheets, homework, projects',
     'Testing and progress tracking system',
@@ -278,7 +277,7 @@ const benefitColumns = [
     points: [
       '8-level roadmap: show it on consultations. Parents frame level-up certificates.',
       'Project-based: kids demo "the game I built" → parents see value → they renew',
-      'Compete with Code Ninjas on product — at 0.01% of franchise cost',
+      'Compete with Code Ninjas on product — at a small part of the franchise cost',
     ],
   },
   {
@@ -403,7 +402,7 @@ export default function CodingCentersPage() {
             </div>
           </div>
 
-          <div className="reveal mt-14 grid grid-cols-2 gap-4 rounded-2xl border border-border bg-white/80 p-4 backdrop-blur sm:p-6 md:grid-cols-4">
+          <div className="reveal mt-14 grid grid-cols-2 gap-4 rounded-2xl border border-white/8 bg-ink-card p-4 sm:p-6 md:grid-cols-4">
             {heroStats.map((s) => (
               <div key={s.label} className="px-2 py-1">
                 <div className="font-heading text-2xl font-bold text-primary sm:text-3xl">
@@ -622,9 +621,9 @@ export default function CodingCentersPage() {
             </div>
           ))}
         </div>
-        <div className="reveal mt-6 rounded-2xl bg-text px-6 py-5 text-white sm:px-8">
+        <div className="reveal mt-6 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-[15px] leading-relaxed sm:text-base">
-            Each program: 36+ lessons, homework, tests, parent reports.
+            Each program: 24–35 core lessons plus extras, homework, tests, parent reports.
             $40/month per program. Start with Scratch — add more as you grow.
           </p>
         </div>
@@ -736,7 +735,7 @@ export default function CodingCentersPage() {
             </ul>
           </div>
         </div>
-        <div className="reveal mt-10 rounded-2xl bg-text px-6 py-6 text-white sm:px-8">
+        <div className="reveal mt-10 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-6 text-white sm:px-8">
           <p className="text-lg leading-relaxed sm:text-xl">
             $40/month is less than one hour of an instructor&rsquo;s pay. But
             it&rsquo;s the difference between &ldquo;program collapses&rdquo; and

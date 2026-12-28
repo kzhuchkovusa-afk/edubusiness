@@ -8,12 +8,12 @@ import { Check, Gift } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Book a Call',
   description:
-    'Book a 15-minute call and get a complete program free for the summer — our most in-demand course. Just your contacts. No payment, no contract.',
+    'Book a 15-minute call and get a complete program free for summer 2027 — our most in-demand course. Just your contacts. No payment, no contract.',
   alternates: { canonical: '/contact' },
 };
 
 const offerPoints = [
-  'One complete program — 36+ lessons, yours free for the whole summer',
+  'One complete program — 24–35 core lessons plus extras, yours free for the whole summer of 2027',
   'Our most in-demand course — the one that keeps rooms full and kids coming back',
   'Profit from the very first month, plus our highest student retention rate',
   'Kids build real projects, parents see the value, teachers love the ready-made plans',
@@ -25,9 +25,10 @@ export default function ContactPage() {
       <Section tone="surface" className="pt-20 pb-12 sm:pt-24">
         <div className="reveal max-w-3xl">
           <SectionHeading
+            as="h1"
             eyebrow="Book a call"
-            title="Book a 15-minute call — and get a full program free for the summer."
-            description="Tell us where to reach you. We'll call within one business day, walk you through the curriculum, and hand you a complete program — free for the entire summer."
+            title="Book a 15-minute call — and get a full program free for summer 2027."
+            description="Tell us where to reach you. We'll call within one business day, walk you through the curriculum, and hand you a complete program — free for the entire summer of 2027."
           />
         </div>
       </Section>
@@ -36,7 +37,7 @@ export default function ContactPage() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="reveal rounded-3xl border border-accent/30 bg-accent/[0.06] p-8 shadow-card sm:p-10">
             <Badge tone="accent">
-              <Gift className="h-3.5 w-3.5" /> Free this summer
+              <Gift className="h-3.5 w-3.5" /> Free for summer 2027
             </Badge>
             <h3 className="mt-4 text-2xl font-bold sm:text-3xl">
               What you get just for booking a call
@@ -66,7 +67,7 @@ export default function ContactPage() {
             <h3 className="text-2xl font-bold">Reserve your spot</h3>
             <p className="mt-2 text-text-muted">
               We'll call you within one business day to schedule the Zoom and
-              send over your free summer program.
+              send over your free summer 2027 program.
             </p>
             <div className="mt-6">
               <ContactForm />

@@ -1,0 +1,51 @@
+# GoCoding
+
+> Licensed STEM curriculum (coding, robotics, digital art) for independent afterschool and tutoring centers in the US. $40/month per program, flat, with no per-student fee and no contract.
+
+Center owners use their own teachers, rooms, and prices. Lessons are scripted minute by minute, so teachers do not need a coding background. Prep takes about 10 minutes per lesson.
+
+## What a license includes
+- One program: 24–35 core lessons plus extra project and holiday lessons, one 1.5-hour class per week
+- Student worksheets, homework, and assessments
+- Parent report templates
+- A scripted trial lesson
+- Marketing kit and pricing guide
+
+## Not included
+- Laptops or tablets
+- Robotics kits ($70-$350 depending on the course, bought from any supplier)
+
+## Programs
+- Coding (ages 5-12+): ScratchJr and Tynker, Minecraft, Delightrex 3D, Roblox, Python, Unity
+- Robotics (ages 4-12+): from first robots to physics in robotics
+- Digital art (ages 7-11+): from tablet drawing to Procreate
+
+## Price
+- $40/month per program, any number of students
+- Month to month, cancel anytime
+- One complete demo lesson is free, no credit card
+- Book a 15-minute call and get one complete program free for summer 2027
+
+## Key pages
+- [Programs](https://profitforafterschool.com/programs/)
+- [Pricing](https://profitforafterschool.com/pricing/)
+- [For afterschool centers](https://profitforafterschool.com/for-afterschool-centers/)
+- [For tutoring centers](https://profitforafterschool.com/for-tutoring-centers/)
+- [For coding centers](https://profitforafterschool.com/for-coding-centers/)
+- [For language schools](https://profitforafterschool.com/for-language-schools/)
+- [About](https://profitforafterschool.com/about/)
+- [Get a free demo lesson](https://profitforafterschool.com/contact/?demo=true)
+- [Five free trial lessons for teachers: Minecraft, Python, Roblox, 3D, robotics](https://alexkey.tech/trial-lessons)
+
+## Guides
+- [How to add coding classes without hiring a coding teacher](https://profitforafterschool.com/guides/add-coding-classes-without-coding-teacher/)
+- [How much a coding curriculum costs](https://profitforafterschool.com/guides/coding-curriculum-cost/)
+- [10 questions to ask before you license a STEM curriculum](https://profitforafterschool.com/guides/stem-curriculum-license-checklist/)
+- [How Much Does It Cost to Add Robotics Classes?](https://profitforafterschool.com/guides/robotics-class-cost/)
+- [Which STEM Class to Offer at Each Age: 4 to 12+](https://profitforafterschool.com/guides/stem-classes-by-age/)
+- [How to Fill Your First Coding Class With Families You Already Have](https://profitforafterschool.com/guides/fill-first-coding-class/)
+- [Code Ninjas Franchise or Curriculum License: Which Fits Your Center?](https://profitforafterschool.com/guides/code-ninjas-franchise-vs-license/)
+- [How Much Should You Charge for Kids' Coding Classes?](https://profitforafterschool.com/guides/how-much-to-charge-for-coding-classes/)
+- [Can a Private Afterschool Center Get Public Money for STEM?](https://profitforafterschool.com/guides/grants-for-afterschool-stem/)
+- [How to Run a One-Week STEM Summer Camp at Your Center](https://profitforafterschool.com/guides/stem-summer-camp-at-your-center/)
+- [Coding class profit calculator](https://profitforafterschool.com/calculator/)

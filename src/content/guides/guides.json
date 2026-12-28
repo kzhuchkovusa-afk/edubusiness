@@ -1,0 +1,1133 @@
+[
+  {
+    "slug": "add-coding-classes-without-coding-teacher",
+    "title": "How to Add Coding Classes Without Hiring a Coding Teacher",
+    "description": "Use a scripted, licensed curriculum and the teacher you already have. The steps, the equipment, and the math for a first group of 5 kids.",
+    "updated": "2026-12-25",
+    "answer": "You can add coding classes to an afterschool or tutoring center without hiring a programmer. License a scripted curriculum, pick one age group, and have a teacher you already employ run a free trial lesson. With a flat $40/month license, one enrolled student covers the cost.",
+    "sections": [
+      {
+        "heading": "Why you do not need a programmer",
+        "paragraphs": [
+          "A beginner class needs someone who can manage a room and follow a plan. The coding knowledge can live in the lesson script: what to say, what to show, and when to let kids work.",
+          "It also protects you when a teacher leaves. If the course lives in one person's head, it leaves with them. If it lives in written lessons, the next teacher picks up where the last one stopped."
+        ]
+      },
+      {
+        "heading": "The 5 steps",
+        "list": [
+          "Pick one age group. Start with the age you already have the most of. Do not launch three programs at once.",
+          "Pick one program for that age. For example: block coding for ages 5–6, Minecraft for 7–8, Roblox for 11+, Python for 12+.",
+          "Choose the teacher. Look for someone who is good with kids and follows a plan. A computer science degree is not needed.",
+          "Run one trial lesson with families you already have. Kids should finish with something they built and can show a parent.",
+          "Open the group when 5 families say yes. Add a second group only when the first is full."
+        ]
+      },
+      {
+        "heading": "What equipment you need",
+        "paragraphs": [
+          "Coding needs one laptop or tablet per student. Robotics also needs a kit, usually $70–$350 depending on the course. If money is tight, start with coding and add robotics later."
+        ]
+      },
+      {
+        "heading": "The math for a first group",
+        "table": {
+          "head": [
+            "Line",
+            "Per month"
+          ],
+          "rows": [
+            [
+              "5 students × $150",
+              "$750"
+            ],
+            [
+              "Curriculum license",
+              "−$40"
+            ],
+            [
+              "Left before teacher pay",
+              "$710"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. Subtract what you pay your teacher for that hour and a half each week. Rent usually does not change, because you are using a room you already have."
+        ]
+      },
+      {
+        "heading": "Mistakes to avoid",
+        "list": [
+          "Building the course yourself first. 36 lesson plans can take 100+ hours before a single child enrolls.",
+          "Buying robotics kits before you know families want the class.",
+          "Selling \"coding\" to parents. Show them what their child made instead."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a teacher with no coding experience teach kids to code?",
+        "a": "Yes, at beginner level, if every lesson is scripted. The teacher reads the plan, tries the project once, and guides the room."
+      },
+      {
+        "q": "How many students do I need to start?",
+        "a": "Most centers run groups of 5 to 10. At $150 per month per child, one student already covers a $40 license."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "coding-curriculum-cost",
+    "title": "How Much Does a Coding Curriculum Cost for an Afterschool Center?",
+    "description": "What five options cost: flat license, per-student, per-seat, building your own, and buying a coding franchise. With sources.",
+    "updated": "2026-12-25",
+    "answer": "A coding curriculum for an afterschool center costs from $480 a year for one flat-price licensed program to about $2,000–$3,600 a year for the per-seat and per-school licenses we checked. Writing your own can cost $5,000–$15,000 in labor. Opening a Code Ninjas franchise center costs $174,750 or more.",
+    "sections": [
+      {
+        "heading": "Five options side by side",
+        "table": {
+          "head": [
+            "Option",
+            "Published price",
+            "How you pay"
+          ],
+          "rows": [
+            [
+              "GoCoding (that's us)",
+              "$40/month per program = $480/year",
+              "Flat. Any number of students."
+            ],
+            [
+              "Tynker for Schools",
+              "$20 per student or $3,600 per school (elementary plan)",
+              "Per student or per school"
+            ],
+            [
+              "Mastery Coding, CS Foundations",
+              "$1,995 for 30 seats, 1 year",
+              "Per seat, renews yearly"
+            ],
+            [
+              "Write it yourself",
+              "$5,000–$15,000 at $50–$150/hour for 100+ hours",
+              "Once, plus updates"
+            ],
+            [
+              "Code Ninjas franchise",
+              "$174,750–$298,250 to open, plus 8% royalty",
+              "Upfront plus a share of sales"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "We sell the first option, so check the others yourself. Prices were checked in December 2026 and vendors change them. Ask each one for a current quote."
+        ]
+      },
+      {
+        "heading": "Per-student or flat price: which is cheaper?",
+        "paragraphs": [
+          "It depends on your headcount. At $20 per student, 24 students cost $480, the same as one flat program at $40/month. Below that, per-student can be cheaper, unless there is a minimum order. Above it, flat wins, and the gap grows with every child you enroll.",
+          "Also compare what is inside. A self-paced platform gives students screens to work through. A lesson-plan license gives your teacher a class to run."
+        ]
+      },
+      {
+        "heading": "Costs people forget",
+        "list": [
+          "Teacher pay for class time and prep time.",
+          "Laptops or tablets, if you do not have them.",
+          "Robotics kits: usually $70–$350 each.",
+          "Setup fees, minimum seats, and yearly contracts. Ask before you sign."
+        ]
+      },
+      {
+        "heading": "When free is enough",
+        "paragraphs": [
+          "Code.org is free and good. If you want a short coding club and have a teacher happy to plan it, start there. Pay for a curriculum when you need a full year of lessons, parent reports, and a class families pay for every month."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the cheapest way to add coding to an afterschool program?",
+        "a": "Free materials such as Code.org cost nothing but need more planning from your teacher. Among paid options, a flat license at $40/month per program costs $480 a year with no per-student fee."
+      },
+      {
+        "q": "Is a coding franchise worth it for an existing center?",
+        "a": "A franchise makes sense if you want a known brand and a separate business. If you already have rooms, teachers, and families, licensing a curriculum lets you add the class without a franchise fee or royalty."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tynker, Elementary School Plan",
+        "url": "https://camps.tynker.com/elementary-school/coding-curriculum"
+      },
+      {
+        "label": "PCS Edventures, Computer Science Foundations",
+        "url": "https://edventures.com/products/computer-science-foundations"
+      },
+      {
+        "label": "1851 Franchise, Code Ninjas costs (2025 FDD)",
+        "url": "https://1851franchise.com/franchise-deep-dive-code-ninjas-franchise-costs-fees-profit-and-data-2721825"
+      }
+    ]
+  },
+  {
+    "slug": "stem-curriculum-license-checklist",
+    "title": "10 Questions to Ask Before You License a STEM Curriculum",
+    "description": "A checklist for afterschool and tutoring center owners: price, contract, teacher prep, resale rights, and what to test first.",
+    "updated": "2026-12-25",
+    "answer": "Before you license a STEM curriculum, ask to run one full lesson with real kids. Then check four things: the total yearly price, the contract length, how much prep your teacher needs, and whether the license lets you charge families for the class.",
+    "sections": [
+      {
+        "heading": "Money and contract",
+        "list": [
+          "What is the total cost for one year with my number of students? Ask for one number, with setup fees and minimums included.",
+          "Does the price go up when I enroll more kids?",
+          "Can I leave any month, or am I signing for a year?",
+          "Am I allowed to charge families for this class? Some school licenses are written for classrooms, not for paid programs."
+        ]
+      },
+      {
+        "heading": "Teaching",
+        "list": [
+          "Can I see one complete lesson, not a sample page?",
+          "How long does a teacher prepare for each class?",
+          "What happens if my teacher leaves in the middle of the year?",
+          "How many weeks of lessons are included, and what comes next for a child who finishes?"
+        ]
+      },
+      {
+        "heading": "Parents and equipment",
+        "list": [
+          "What will parents see: reports, projects, a trial lesson?",
+          "What must I buy that is not in the price, such as laptops, software, or kits?"
+        ]
+      },
+      {
+        "heading": "Why this matters now",
+        "paragraphs": [
+          "Parents are asking for it. In the Afterschool Alliance's America After 3PM survey, 65% of parents said STEM matters when they choose an afterschool program, up from 53% in 2014."
+        ]
+      },
+      {
+        "heading": "Our own answers",
+        "table": {
+          "head": [
+            "Question",
+            "GoCoding"
+          ],
+          "rows": [
+            [
+              "Yearly cost",
+              "$480 per program ($40/month)"
+            ],
+            [
+              "Per-student fee",
+              "None"
+            ],
+            [
+              "Contract",
+              "None. Month to month."
+            ],
+            [
+              "Teacher prep",
+              "10 minutes per lesson"
+            ],
+            [
+              "Lessons included",
+              "24–35 core lessons plus extras"
+            ],
+            [
+              "Not included",
+              "Laptops or tablets; robotics kits ($70–$350)"
+            ],
+            [
+              "Try first",
+              "One complete demo lesson, free"
+            ]
+          ]
+        }
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does it mean to license a curriculum?",
+        "a": "You pay for the right to teach someone else's ready-made lessons in your center. You keep your own name, your own prices, and your own families. A franchise is different: you also buy the brand and usually pay a share of sales."
+      },
+      {
+        "q": "What is the best way to test a curriculum?",
+        "a": "Give one lesson to the teacher who would really run it, let them prepare alone, and watch from the back of the room. If the kids are busy and the teacher is calm, it works for your center."
+      }
+    ],
+    "sources": [
+      {
+        "label": "K-12 Dive on the America After 3PM STEM report",
+        "url": "https://www.k12dive.com/news/stem-in-after-school-programs-sees-extraordinary-growth/829309/"
+      }
+    ]
+  },
+  {
+    "slug": "robotics-class-cost",
+    "title": "How Much Does It Cost to Add Robotics Classes?",
+    "description": "Kit prices by age, the full startup cost for a group of 6, and how many months it takes to earn it back.",
+    "updated": "2026-12-26",
+    "answer": "Adding a robotics class costs about $490 to $940 to start for a group of 6 with $150 kits: $450 if kids share a kit in pairs, $900 if each child has one, plus a $40/month curriculum license. At $150 per child per month, the kits can pay for themselves in the first or second month.",
+    "sections": [
+      {
+        "heading": "Kit prices by age",
+        "table": {
+          "head": [
+            "Age",
+            "Class",
+            "Kit price (about)"
+          ],
+          "rows": [
+            [
+              "4–5",
+              "First robots, no screens",
+              "$70–$100"
+            ],
+            [
+              "6",
+              "Simple robots with sensors",
+              "$80–$150"
+            ],
+            [
+              "7–8",
+              "Gears, levers, and motors",
+              "$100–$200"
+            ],
+            [
+              "9–10",
+              "Sensors and self-driving robots",
+              "$150–$250"
+            ],
+            [
+              "11+",
+              "Advanced builds",
+              "$200–$350"
+            ],
+            [
+              "12+",
+              "Physics through robots",
+              "$200–$350"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "These are the kit ranges for our own robotics programs. You buy kits from any supplier. We do not sell them, so check today's price before you order."
+        ]
+      },
+      {
+        "heading": "The math for one group of 6",
+        "table": {
+          "head": [
+            "Line",
+            "Kids share in pairs",
+            "One kit per child"
+          ],
+          "rows": [
+            [
+              "Kits at $150 each",
+              "$450 (3 kits)",
+              "$900 (6 kits)"
+            ],
+            [
+              "Income: 6 × $150 a month",
+              "$900",
+              "$900"
+            ],
+            [
+              "Teacher: 6 hours × $25",
+              "−$150",
+              "−$150"
+            ],
+            [
+              "Curriculum license",
+              "−$40",
+              "−$40"
+            ],
+            [
+              "Left each month",
+              "$710",
+              "$710"
+            ],
+            [
+              "Months to earn back the kits",
+              "1",
+              "2"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. It assumes one 1.5-hour class a week and a room you already have. Put your own numbers into our free profit calculator."
+        ]
+      },
+      {
+        "heading": "How to spend less at the start",
+        "list": [
+          "Run one trial lesson before you buy a full set. Buy one or two kits, not six.",
+          "Ask if two kids can share a kit in that course. Pairs cut the kit cost in half.",
+          "Start with one age group. Each age needs different kits.",
+          "Keep kits at the center. The next group uses the same ones.",
+          "Ask your supplier about spare parts. Small pieces get lost."
+        ]
+      },
+      {
+        "heading": "Robotics or coding first?",
+        "paragraphs": [
+          "Start with coding if you already have laptops or tablets. There is nothing else to buy.",
+          "Start with robotics if most of your kids are 4 to 8, or if parents ask for less screen time. Young kids learn well with something they can hold."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need an engineer to teach robotics to kids?",
+        "a": "Not for beginner classes. If each lesson is scripted, a teacher who is good with kids can build the project once, then guide the room."
+      },
+      {
+        "q": "Can the same robotics kits be used for more than one group?",
+        "a": "Yes. Kits stay at your center, so a second group at the same level can use the same set on another day. Plan a small budget for lost parts."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "stem-classes-by-age",
+    "title": "Which STEM Class to Offer at Each Age: 4 to 12+",
+    "description": "A simple age-by-age table: what kids can do, which class fits, and what you need to buy.",
+    "updated": "2026-12-26",
+    "answer": "Match the class to the age you already have most of. Ages 4–5 do best with screen-free robots. Ages 5–6 can start block coding. Ages 7–8 are ready for Minecraft coding and mechanical robots, 9–10 for 3D worlds, 11+ for Roblox, and 12+ for Python, Unity, or physics in robotics.",
+    "sections": [
+      {
+        "heading": "The table",
+        "table": {
+          "head": [
+            "Age",
+            "Coding",
+            "Robotics",
+            "Digital art"
+          ],
+          "rows": [
+            [
+              "4–5",
+              "—",
+              "First robots, no screens",
+              "—"
+            ],
+            [
+              "5–6",
+              "Block coding: ScratchJr and Tynker",
+              "Simple robots (age 6)",
+              "—"
+            ],
+            [
+              "7–8",
+              "Coding and AI in Minecraft",
+              "Mechanical robots",
+              "Digital drawing"
+            ],
+            [
+              "9–10",
+              "3D worlds",
+              "Sensors and self-driving robots",
+              "—"
+            ],
+            [
+              "11+",
+              "Roblox games",
+              "Advanced robots",
+              "Illustration in Procreate"
+            ],
+            [
+              "12+",
+              "Python, Unity",
+              "Physics in robotics",
+              "—"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is the order of our own programs. Other providers split ages a little differently, but the path is similar: hands first, then blocks, then real code."
+        ]
+      },
+      {
+        "heading": "How to pick your first class",
+        "list": [
+          "Count your current students by age. The biggest group is your first class.",
+          "Check what you own. Laptops or tablets point to coding. No devices points to robotics for young kids.",
+          "Pick one class from the table. One, not three.",
+          "Run a free trial lesson with families you already have."
+        ]
+      },
+      {
+        "heading": "Can you mix ages?",
+        "paragraphs": [
+          "One or two years apart is fine. A 7-year-old and an 11-year-old in one group is hard: one is lost or the other is bored. If you have only a few kids of each age, open one group for the bigger age and start a waiting list for the other."
+        ]
+      },
+      {
+        "heading": "Why the next step matters",
+        "paragraphs": [
+          "A child who finishes one class needs a clear next one. Without it, the family leaves in June. Show parents the whole path on day one: this year Minecraft, next year 3D worlds, then Roblox.",
+          "One child who stays a second year at $150 a month is worth $1,800 more to your center."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best age to start coding classes?",
+        "a": "Kids can start block coding at about 5 or 6, when they can follow picture steps. Text coding such as Python fits better from about 12."
+      },
+      {
+        "q": "What STEM class works for 4-year-olds?",
+        "a": "Screen-free robots and simple digital drawing. Both let kids learn order, cause, and effect without reading."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "fill-first-coding-class",
+    "title": "How to Fill Your First Coding Class With Families You Already Have",
+    "description": "A 2-week plan with messages you can copy. No ads needed to get your first 5 students.",
+    "updated": "2026-12-26",
+    "answer": "To fill a first coding class, start with families you already teach. Invite them to one free trial lesson, let each child show a parent what they made, and offer a spot that same day. You need 5 families to open a group, so invite at least 15 to 20.",
+    "sections": [
+      {
+        "heading": "The 2-week plan",
+        "list": [
+          "Day 1: pick one age group, one class, and one date for the trial lesson.",
+          "Day 2: message the parents of every child that age. Use the text below.",
+          "Day 5: talk to parents at pickup. A 20-second chat works better than a flyer.",
+          "Day 8: send a reminder with the number of spots left. Use the real number.",
+          "Day 10: run the trial lesson. Kids finish with a small game or animation.",
+          "Last 10 minutes: parents come in and each child shows their work.",
+          "Same day: offer the class, the price, and the start date. Follow up the next morning."
+        ]
+      },
+      {
+        "heading": "Messages you can copy",
+        "paragraphs": [
+          "Invitation: “Hi [parent name]! We are opening a coding class for ages 7–8. [Child] can try the first lesson free on [date] at [time]. They will build a small game and show it to you at the end. We have [number] spots. Should I save one?”",
+          "Reminder: “Hi [parent name], the free coding lesson is this [day] at [time]. [Number] spots are left. Would [child] like one?”",
+          "After the lesson: “[Child] did great today and built [project]. The class starts [date], once a week, $150 a month. Would you like me to hold a spot until [date]?”"
+        ]
+      },
+      {
+        "heading": "What to say when parents ask",
+        "table": {
+          "head": [
+            "Parent asks",
+            "Simple answer"
+          ],
+          "rows": [
+            [
+              "Is my child too young?",
+              "Show the class for that age and let them try it free."
+            ],
+            [
+              "Isn't this more screen time?",
+              "They make things here. Ask your child to show you what they built today."
+            ],
+            [
+              "Is the teacher a programmer?",
+              "Every lesson follows a clear plan. Our teacher is great with kids."
+            ],
+            [
+              "Why this price?",
+              "It is one class a week for a full month, with projects and progress reports."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The math",
+        "table": {
+          "head": [
+            "Step",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Families invited",
+              "20"
+            ],
+            [
+              "Kids at the trial lesson",
+              "10"
+            ],
+            [
+              "Kids who sign up",
+              "5"
+            ],
+            [
+              "New income at $150 each",
+              "$750 a month"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. If fewer families come, invite brothers, sisters, and friends before you pay for ads."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many students do I need to open a coding class?",
+        "a": "Five is a good start. At $150 a month each, that is $750 a month before teacher pay and a $40 license."
+      },
+      {
+        "q": "Should the trial lesson be free?",
+        "a": "Yes, for families you already have. The cost is about 90 minutes of teacher time, and parents see a result before they pay."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "slug": "code-ninjas-franchise-vs-license",
+    "title": "Code Ninjas Franchise or Curriculum License: Which Fits Your Center?",
+    "description": "Startup cost, monthly fees, contract length, and control, side by side. With a simple way to decide.",
+    "updated": "2026-12-26",
+    "answer": "If you already run a center, a curriculum license is usually the cheaper way to add coding: ours is $40 a month per program. A Code Ninjas franchise costs about $175,000 to $298,000 to open, plus 8% of sales. Choose the franchise if you want a separate business with a known brand.",
+    "sections": [
+      {
+        "heading": "Side by side",
+        "table": {
+          "head": [
+            "What you compare",
+            "Code Ninjas franchise",
+            "GoCoding license (that's us)"
+          ],
+          "rows": [
+            [
+              "Cost to start",
+              "$174,750–$298,250, including a $40,000 franchise fee",
+              "$0 setup"
+            ],
+            [
+              "Ongoing cost",
+              "8% of sales, plus 2.25% for the brand fund",
+              "$40 a month per program, flat"
+            ],
+            [
+              "Commitment",
+              "10-year first term",
+              "Month to month"
+            ],
+            [
+              "Brand",
+              "Theirs, already known to parents",
+              "Yours"
+            ],
+            [
+              "Who sets prices and classes",
+              "You work inside their system",
+              "You decide"
+            ],
+            [
+              "Location",
+              "A separate center",
+              "Rooms you already have"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Franchise numbers come from summaries of the 2025 Franchise Disclosure Document (FDD). Newer summaries show slightly different fees. We sell the license, so check both sides. Before you sign anything, a franchise company must give you its current FDD."
+        ]
+      },
+      {
+        "heading": "What the fees mean each month",
+        "table": {
+          "head": [
+            "Monthly sales from coding",
+            "Franchise fees (8% + 2.25%)",
+            "License for one program"
+          ],
+          "rows": [
+            [
+              "$1,000",
+              "$102.50",
+              "$40"
+            ],
+            [
+              "$3,000",
+              "$307.50",
+              "$40"
+            ],
+            [
+              "$10,000",
+              "$1,025",
+              "$40"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is simple percentage math. Some franchises also charge minimum or technology fees, so ask for the full list."
+        ]
+      },
+      {
+        "heading": "Choose the franchise if",
+        "list": [
+          "You want to open a new business, not add a class.",
+          "You want a brand parents already know.",
+          "You have the money to open and are ready for a 10-year agreement."
+        ]
+      },
+      {
+        "heading": "Choose a license if",
+        "list": [
+          "You already have rooms, teachers, and families.",
+          "You want to test coding with one group first.",
+          "You want to keep your own name and your own prices."
+        ]
+      },
+      {
+        "heading": "What a license does not give you",
+        "paragraphs": [
+          "You do not get a famous sign on the door, a protected territory, or a team that opens the center for you. You find your own students, usually from families you already teach."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much does a Code Ninjas franchise cost?",
+        "a": "Summaries of the 2025 disclosure document list $174,750 to $298,250 to open a center, plus a royalty of 8% of sales and 2.25% for the brand fund."
+      },
+      {
+        "q": "Can I offer coding classes without a franchise?",
+        "a": "Yes. You can license a ready curriculum or write your own, and teach it under your center's name."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDD Exchange, Code Ninjas costs and fees (2025 FDD)",
+        "url": "https://fddexchange.com/fdd/code-ninjas-2025/"
+      },
+      {
+        "label": "1851 Franchise, Code Ninjas costs (2025 FDD)",
+        "url": "https://1851franchise.com/franchise-deep-dive-code-ninjas-franchise-costs-fees-profit-and-data-2721825"
+      }
+    ]
+  },
+  {
+    "slug": "how-much-to-charge-for-coding-classes",
+    "title": "How Much Should You Charge for Kids' Coding Classes?",
+    "description": "What others charge, a 3-step way to set your own price, and the profit at $120, $150, and $200 a month.",
+    "updated": "2026-12-26",
+    "answer": "Many weekly in-person coding classes for kids cost parents about $120 to $250 a month. A simple place to start is $150 a month for one 90-minute class a week. That is about $35 per class. Check two or three centers near you, then move your price up or down.",
+    "sections": [
+      {
+        "heading": "What others charge",
+        "table": {
+          "head": [
+            "Where",
+            "Price we found"
+          ],
+          "rows": [
+            [
+              "Alpha Coding, group plan",
+              "From $120 a month for the youngest group"
+            ],
+            [
+              "Code Ninjas, in person",
+              "About $150–$250 a month, set by each location"
+            ],
+            [
+              "Outschool, online group classes",
+              "About $12–$36 per class"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Checked in December 2026. The Code Ninjas range is a third-party estimate, because each location sets its own price. Your city may be cheaper or more expensive."
+        ]
+      },
+      {
+        "heading": "Set your price in 3 steps",
+        "list": [
+          "Find your lowest price. Add teacher pay, rent, and the license for a month. Divide by 5 kids. Below that number you lose money.",
+          "Call two or three centers near you. Ask the price, the class length, and the group size.",
+          "Pick a price between the two and keep it for one full group. Raise it for the next group if the first one fills fast."
+        ]
+      },
+      {
+        "heading": "The math at three prices",
+        "table": {
+          "head": [
+            "Price per child",
+            "6 kids pay",
+            "After teacher ($150) and license ($40)"
+          ],
+          "rows": [
+            [
+              "$120 a month",
+              "$720",
+              "$530"
+            ],
+            [
+              "$150 a month",
+              "$900",
+              "$710"
+            ],
+            [
+              "$200 a month",
+              "$1,200",
+              "$1,010"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. It assumes one 90-minute class a week, a teacher at $25 an hour, four weeks in a month, and a room you already have. Going from $120 to $200 almost doubles what is left."
+        ]
+      },
+      {
+        "heading": "How to say the price to a parent",
+        "paragraphs": [
+          "Say what the child gets first, then the price: “Every week [child] builds a new project and brings it home to show you. It is $150 a month.” Then stop talking and let the parent ask."
+        ]
+      },
+      {
+        "heading": "Mistakes to avoid",
+        "list": [
+          "Charging per visit. A monthly price keeps income steady when a child misses a week.",
+          "Starting with a discount. Offer a free trial lesson instead.",
+          "Forgetting robotics kits. If the class needs a kit, add it to the price or charge for it once."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I charge more for robotics than for coding?",
+        "a": "Often yes, because of the kits. Keep the monthly price close to coding and charge a one-time kit fee, so parents see why."
+      },
+      {
+        "q": "How many kids do I need to make money?",
+        "a": "In our example, costs are $190 a month: $150 for the teacher and $40 for the license. At $150 per child, two kids cover it. Rent, if you pay extra for it, adds to that."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alpha Coding, membership plans",
+        "url": "https://alphacoding.pike13.com/pages/membership-plans"
+      },
+      {
+        "label": "Bright Coders, Code Ninjas cost comparison (2026)",
+        "url": "https://learn.bright-coders.com/blog/code-ninjas-vs-bright-coders"
+      },
+      {
+        "label": "Outschool, coding and tech classes",
+        "url": "https://outschool.com/online-classes/coding-and-tech"
+      }
+    ]
+  },
+  {
+    "slug": "grants-for-afterschool-stem",
+    "title": "Can a Private Afterschool Center Get Public Money for STEM?",
+    "description": "Two US programs to know, who can apply, and what to do first. Written for private center owners.",
+    "updated": "2026-12-26",
+    "answer": "Sometimes. Under federal rules, private organizations, including for-profit ones, can apply for 21st Century Community Learning Centers grants, but each state runs its own competition. Most private centers have an easier first step: accept child care subsidies, which help eligible families pay for care until a child turns 13.",
+    "sections": [
+      {
+        "heading": "Two programs side by side",
+        "table": {
+          "head": [
+            "",
+            "21st CCLC grant",
+            "Child care subsidy (CCDF)"
+          ],
+          "rows": [
+            [
+              "What it is",
+              "A grant for afterschool programs",
+              "Help with the bill for eligible families"
+            ],
+            [
+              "Who gets the money",
+              "Schools and organizations that win a state competition",
+              "Usually follows the child to an approved provider"
+            ],
+            [
+              "Can a for-profit center take part?",
+              "Federal rules allow it. Check your state.",
+              "Often yes, if you meet state rules"
+            ],
+            [
+              "Can it support STEM?",
+              "Yes. STEM and technology classes are allowed activities.",
+              "It pays for care, not for school lessons or tuition"
+            ],
+            [
+              "How hard is it?",
+              "Long application, usually with a school partner",
+              "State forms and health and safety rules"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "If you want the 21st CCLC grant",
+        "list": [
+          "Search for “21st CCLC” and your state's education department. Each state sets its own dates and rules.",
+          "Read the page about who can apply. New Jersey's list names for-profit agencies. Arizona asks for-profit applicants to contact the program office first.",
+          "Talk to a school near you. The program is built around students from high-poverty schools, and joint applications with a school district get priority.",
+          "Ask to be a partner. If applying alone is too much, a school or nonprofit that applies can include your center as the STEM provider."
+        ]
+      },
+      {
+        "heading": "If you want to accept child care subsidies",
+        "list": [
+          "Go to childcare.gov and open your state's page.",
+          "Ask what a school-age program needs: a license, or approval without one.",
+          "Ask how much the state pays per child and when. Compare it with your price.",
+          "Tell your families. Some may qualify and not know it."
+        ]
+      },
+      {
+        "heading": "Do not wait for a grant to start",
+        "paragraphs": [
+          "A grant can take months, and you may not win. One coding group can start small: 5 kids at $150 a month bring in $750 before teacher pay and a $40 license. Results with a real group also make a stronger application."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a for-profit afterschool center apply for a 21st CCLC grant?",
+        "a": "Federal guidance includes for-profit organizations. States run the competitions and add their own rules, so check with your state's education department before you write anything."
+      },
+      {
+        "q": "Does the grant pay for coding and robotics?",
+        "a": "STEM and technology education are allowed activities. The grant pays for a full program for students from eligible schools, not for one class at a private center."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US Department of Education, 21st CCLC guidance",
+        "url": "https://www.ed.gov/media/document/21st-century-community-learning-centers-non-regulatory-guidance-107642.pdf"
+      },
+      {
+        "label": "New Jersey Department of Education, 21st CCLC competition",
+        "url": "https://www.nj.gov/education/grants/opportunities/2027/27-EK78-H05_NGO.shtml"
+      },
+      {
+        "label": "Arizona Department of Education, 21st CCLC guidance (FY2027)",
+        "url": "https://www.azed.gov/sites/default/files/2026-08/Cycle%2022%20FY2027%20Application%20Guidance%20%20%28Cohort%202%29.pdf"
+      },
+      {
+        "label": "Afterschool Alliance, school-age child care",
+        "url": "https://afterschoolalliance.org/Issue-School-Age-Child-Care.cfm"
+      }
+    ]
+  },
+  {
+    "slug": "stem-summer-camp-at-your-center",
+    "title": "How to Run a One-Week STEM Summer Camp at Your Center",
+    "description": "The math for a half-day week with 8 kids, a daily schedule, staffing, and what to do from January to June.",
+    "updated": "2026-12-28",
+    "answer": "Start with one half-day week, one age group, and 8 kids. At $200 per child, that brings in $1,600. After a teacher, a helper, supplies, and a curriculum license, about $620 is left, before rent and insurance. Open sign-up in January or February, when many camps do.",
+    "sections": [
+      {
+        "heading": "What families pay for camp",
+        "table": {
+          "head": [
+            "Camp",
+            "Price we found"
+          ],
+          "rows": [
+            [
+              "Code Ninjas, half day, one Oregon location",
+              "$250 a week, or $225 per camp if you book morning and afternoon"
+            ],
+            [
+              "Code Ninjas, one Colorado location",
+              "$199 to $428, depending on the camp"
+            ],
+            [
+              "Day camps of all kinds, average paid in 2024",
+              "About $100 a day"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Checked in December 2026 from search results. Each location sets its own price, so call two camps near you before you set yours."
+        ]
+      },
+      {
+        "heading": "The math for one half-day week",
+        "table": {
+          "head": [
+            "Line",
+            "5 kids",
+            "8 kids"
+          ],
+          "rows": [
+            [
+              "Income at $200 per child",
+              "$1,000",
+              "$1,600"
+            ],
+            [
+              "Teacher: 20 hours × $25",
+              "−$500",
+              "−$500"
+            ],
+            [
+              "Helper: 20 hours × $18",
+              "−$360",
+              "−$360"
+            ],
+            [
+              "Supplies and snacks: $10 per child",
+              "−$50",
+              "−$80"
+            ],
+            [
+              "Curriculum license for the month",
+              "−$40",
+              "−$40"
+            ],
+            [
+              "Left before rent and insurance",
+              "$50",
+              "$620"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. It counts 15 camp hours plus 5 hours to set up and clean up. It assumes you already have laptops.",
+          "With 5 kids you almost break even. So set a minimum, such as 6 kids, and a date when you decide if the week runs."
+        ]
+      },
+      {
+        "heading": "A simple day, 9 to 12",
+        "table": {
+          "head": [
+            "Time",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "9:00–9:15",
+              "Arrival and a short warm-up game"
+            ],
+            [
+              "9:15–10:30",
+              "Lesson 1: build something new"
+            ],
+            [
+              "10:30–11:00",
+              "Snack and time to move"
+            ],
+            [
+              "11:00–11:45",
+              "Lesson 2: improve it and add your own idea"
+            ],
+            [
+              "11:45–12:00",
+              "Show and tell, clean up, pickup"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "On Friday, invite parents for the last 20 minutes. Each child shows one project. That is also the best time to offer a weekly class for September."
+        ]
+      },
+      {
+        "heading": "Pick one age group",
+        "table": {
+          "head": [
+            "Ages",
+            "Theme that fits one week",
+            "What you need"
+          ],
+          "rows": [
+            [
+              "7–8",
+              "Coding in Minecraft",
+              "A laptop with Minecraft per child"
+            ],
+            [
+              "9–10",
+              "Build 3D worlds",
+              "A laptop with a browser per child"
+            ],
+            [
+              "11+",
+              "Make a Roblox game",
+              "A Windows or Mac laptop per child"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Do not mix ages 7 and 12 in one room. The young ones get lost and the older ones get bored."
+        ]
+      },
+      {
+        "heading": "Staff and rules to check first",
+        "list": [
+          "Count adults. American Camp Association guidance for day camps is 1 adult for 8 kids ages 6–8, and 1 for 10 kids ages 9–14. We suggest two adults even for a small group.",
+          "Call your state child care office. Ask if a one-week camp needs a license or an exemption. Rules differ: Georgia, for example, asks day camps to apply for an exemption every year.",
+          "Ask your city or county about local permits.",
+          "Ask your insurance company if your policy covers a summer camp.",
+          "Collect allergies, emergency contacts, and pickup names before day one."
+        ]
+      },
+      {
+        "heading": "What to do from January to June",
+        "list": [
+          "January: pick the week, the age group, and the price. Call the state office.",
+          "February: open sign-up for families you already teach. Give them one week before everyone else.",
+          "March and April: invite their friends and nearby schools.",
+          "May: check your minimum. Run the week, or move families to another one.",
+          "June: your teacher runs one lesson with real kids as a rehearsal."
+        ]
+      },
+      {
+        "heading": "Where we fit in",
+        "paragraphs": [
+          "We sell a curriculum license, so here is our part. One GoCoding program is $40 a month and has 24–35 core lessons of 1.5 hours. They are written for a weekly class, so for camp your teacher picks a few and splits them into shorter parts. Right now you can book a 15-minute call and get one program free for summer 2027. Free materials such as Code.org can work for a week too, if your teacher has time to plan it."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much should I charge for a week of STEM camp?",
+        "a": "One Code Ninjas location lists half-day camps at $250 a week, and another starts at $199. $200 is a simple place to start. Check two camps near you first."
+      },
+      {
+        "q": "How many kids do I need to run a camp week?",
+        "a": "In our example, 5 kids at $200 almost break even with a teacher and a helper. With 8 kids, about $620 is left before rent and insurance."
+      },
+      {
+        "q": "When should I open camp registration?",
+        "a": "January or February. City programs and YMCAs often open summer sign-up between late January and early March, and some camps open earlier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Enrichment.kids, Code Ninjas camps in Beaverton, OR",
+        "url": "https://enrichment.kids/or/beaverton/code-ninjas-coding-camps"
+      },
+      {
+        "label": "Macaroni KID, Code Ninjas Parker, CO summer camps",
+        "url": "https://highlandsranch.macaronikid.com/directory/5e59e3dc5f50ed753057e719/code-ninjas-parker-summer-camps"
+      },
+      {
+        "label": "ActivityHero, what families paid for camp in 2024",
+        "url": "https://www.activityhero.com/blog/how-families-lower-summer-camp-cost/"
+      },
+      {
+        "label": "American Camp Association, camper-to-staff ratios",
+        "url": "https://www.acacamps.org/sites/default/files/resource_library/09-CSA-Camper-to-staff-ratios.doc"
+      },
+      {
+        "label": "Georgia DECAL, child care exemptions",
+        "url": "https://www.decal.ga.gov/CCS/Exemptions.aspx"
+      },
+      {
+        "label": "YMCA of Metropolitan Chicago, 2026 camp registration dates",
+        "url": "https://www.ymcachicago.org/News-Events/Summer-Camp-2026-Registration-Timeline/"
+      }
+    ]
+  }
+]

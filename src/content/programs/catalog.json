@@ -7,7 +7,7 @@
       "name": "Coding",
       "tone": "primary",
       "headline": "From visual blocks to Python. Ages 5–12+.",
-      "subtitle": "7 programs that take kids from their first drag-and-drop to writing real code.",
+      "subtitle": "6 programs that take kids from their first drag-and-drop to writing real code.",
       "programs": [
         {
           "slug": "first-steps-coding",
@@ -62,15 +62,6 @@
           "matrixRows": [5],
           "description": "Professional game development using the Unity engine and C#. Kids create 3D games from scratch — the same tools used by real studios.",
           "equipment": "Laptop (Windows/Mac) with Unity installed"
-        },
-        {
-          "slug": "3d-modeling",
-          "name": "3D Modeling",
-          "ages": "Ages 12+",
-          "level": "Advanced",
-          "matrixRows": [5],
-          "description": "Digital 3D design and modeling. Skills applicable to gaming, architecture, product design, and animation — a creative-technical hybrid.",
-          "equipment": "Laptop with 3D software"
         }
       ]
     },
@@ -78,8 +69,8 @@
       "id": "robotics",
       "name": "Robotics",
       "tone": "warning",
-      "headline": "From screen-free robots to Arduino circuits. Ages 4–12+.",
-      "subtitle": "7 programs that take kids from their first robot to real electronics and physics.",
+      "headline": "From screen-free robots to real physics. Ages 4–12+.",
+      "subtitle": "6 programs that take kids from their first robot to advanced builds and physics.",
       "programs": [
         {
           "slug": "first-robotics-qobo",
@@ -134,15 +125,6 @@
           "matrixRows": [5],
           "description": "Applies physics principles — force, motion, energy — through robotics projects. Science, engineering, and coding in one program.",
           "equipment": "Advanced robotics kit (~$200–350)"
-        },
-        {
-          "slug": "arduino-robotics-circuits",
-          "name": "Arduino Robotics & Circuits",
-          "ages": "Ages 12+",
-          "level": "Advanced",
-          "matrixRows": [5],
-          "description": "Real electronics: Arduino microcontrollers, circuits, sensors, actuators. The bridge from educational robotics to real engineering.",
-          "equipment": "Arduino starter kit (~$70–150)"
         }
       ]
     },
@@ -150,18 +132,9 @@
       "id": "creativity",
       "name": "Creativity",
       "tone": "accent",
-      "headline": "Digital art from finger painting to professional illustration. Ages 4–11+.",
+      "headline": "Digital art from first digital drawings to professional illustration. Ages 7–11+.",
       "subtitle": "Creative-technical programs that bridge art and technology.",
       "programs": [
-        {
-          "slug": "digital-art-for-kids",
-          "name": "Digital Art for Kids",
-          "ages": "Ages 4–6",
-          "level": "Beginner",
-          "matrixRows": [0, 1],
-          "description": "Introduction to digital drawing and creative expression. Kids explore color, shape, and composition using kid-friendly digital tools.",
-          "equipment": "Tablet with drawing app"
-        },
         {
           "slug": "digital-drawing-pro",
           "name": "Digital Drawing Pro",

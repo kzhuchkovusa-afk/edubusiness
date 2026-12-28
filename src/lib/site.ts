@@ -1,8 +1,8 @@
 /**
  * Canonical site URL, used for metadata, Open Graph, sitemap, and robots.
- * Set NEXT_PUBLIC_SITE_URL in the environment (e.g. Netlify env vars) to your
- * production domain. Falls back to a placeholder for local development.
+ * Override with NEXT_PUBLIC_SITE_URL; falls back to the production domain so a
+ * missing variable can never publish wrong canonicals.
  */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://gocoding.example.com'
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://profitforafterschool.com'
 ).replace(/\/+$/, '');

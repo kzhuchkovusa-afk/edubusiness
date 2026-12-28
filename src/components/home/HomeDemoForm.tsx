@@ -1,6 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import PrivacyNote from '@/components/shared/PrivacyNote';
+import { trackLead } from '@/lib/track';
 import { ArrowRight } from 'lucide-react';
 
 const FORM_NAME = 'homepage-demo';
@@ -36,6 +38,7 @@ export default function HomeDemoForm({
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setState('submitted');
+      trackLead(FORM_NAME);
       form.reset();
     } catch {
       setState('error');
@@ -70,7 +73,7 @@ export default function HomeDemoForm({
         data-netlify="true"
         data-netlify-honeypot="bot-field"
         onSubmit={handleSubmit}
-        className="flex w-full flex-col gap-3 sm:flex-row"
+        className="flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap"
       >
         <input type="hidden" name="form-name" value={FORM_NAME} />
         <p className="hidden" aria-hidden>
@@ -94,6 +97,7 @@ export default function HomeDemoForm({
         {state === 'error' && (
           <p className="text-sm text-white">Something went wrong — try again.</p>
         )}
+        <PrivacyNote className="text-white/80 sm:basis-full" />
       </form>
     );
   }
@@ -124,6 +128,7 @@ export default function HomeDemoForm({
         {state === 'submitting' ? 'Sending…' : 'Send Me the Free Lesson'}
         <ArrowRight className="h-4 w-4" />
       </button>
+      <PrivacyNote className="text-center" />
       {state === 'error' ? (
         <p className="text-center text-sm text-flame">
           Something went wrong — please try again.

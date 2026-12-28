@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import Button from '@/components/shared/Button';
+import PrivacyNote from '@/components/shared/PrivacyNote';
+import { trackLead } from '@/lib/track';
 import { Send } from 'lucide-react';
 
 const FORM_NAME = 'afterschool-demo';
@@ -33,6 +35,7 @@ export default function AfterschoolDemoForm() {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setState('submitted');
+      trackLead(FORM_NAME);
       form.reset();
     } catch {
       setState('error');
@@ -78,6 +81,7 @@ export default function AfterschoolDemoForm() {
           {state === 'submitting' ? 'Sending…' : 'Get Your Free Demo Lesson'}{' '}
           <Send className="h-4 w-4" />
         </Button>
+        <PrivacyNote className="mt-3" />
         {state === 'error' && (
           <p className="mt-3 text-sm text-danger">
             Something went wrong. Please try again.

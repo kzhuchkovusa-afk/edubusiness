@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       'About GoCoding — Affordable STEM Curriculum for Independent Afterschool Centers',
   },
   description:
-    "Built by afterschool center operators, not consultants. 15+ STEM programs, $40/month, 95% student retention. Curriculum + business model + community. There's no scenario where you don't succeed.",
+    "Built by afterschool center operators, not consultants. 14 STEM programs, $40/month, 95% monthly student retention. Curriculum + business model + community. There's no scenario where you don't succeed.",
   alternates: { canonical: '/about' },
 };
 
@@ -33,7 +33,7 @@ const values: Value[] = [
     tone: 'primary',
     paragraphs: [
       "Affordable doesn't mean cheap. It means fair.",
-      'A single mom running a tutoring center in Queens shouldn’t need $350,000 to offer coding. A retired teacher starting an afterschool program in a church basement shouldn’t need venture capital to compete with Code Ninjas.',
+      'A single mom running a tutoring center in Queens shouldn’t need $175,000 to offer coding. A retired teacher starting an afterschool program in a church basement shouldn’t need venture capital to compete with Code Ninjas.',
       "$40/month is a number where the answer is always 'yes.' Where the risk is zero. Where one student — just one — covers the entire cost on day one.",
       "We didn't price this at $40 because we couldn't charge more. We priced it at $40 because we want every independent center in America to say yes without thinking twice.",
     ],
@@ -66,7 +66,7 @@ const pillars = [
   {
     tone: 'primary' as const,
     title: 'The curriculum',
-    body: ['15+ battle-tested programs across Coding, Robotics, and Digital Art. Ages 4 to 12+. Each covers a full academic year — 1 class per week, 1.5 hours. Lesson plans, homework, assessments, parent reports, scripted trial lessons. Everything your teacher needs to walk in and teach with confidence.'],
+    body: ['14 battle-tested programs across Coding, Robotics, and Digital Art. Ages 4 to 12+. Each covers a full academic year — 1 class per week, 1.5 hours. Lesson plans, homework, assessments, parent reports, scripted trial lessons. Everything your teacher needs to walk in and teach with confidence.'],
     points: [],
   },
   {
@@ -164,8 +164,8 @@ export default function AboutPage() {
               franchise. For $40/month.
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-text-muted sm:text-xl">
-              Not <s className="text-text-muted/70">$350,000</s>. Not{' '}
-              <s className="text-text-muted/70">$120,000</s>. Not even{' '}
+              Not <s className="text-text-muted/70">$298,000</s>. Not{' '}
+              <s className="text-text-muted/70">$175,000</s>. Not even{' '}
               <s className="text-text-muted/70">$1,000</s>.{' '}
               <span className="font-extrabold text-accent">$40.</span>{' '}
               {"That's the hill we're willing to die on."}
@@ -277,7 +277,7 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
-        <div className="reveal mt-8 rounded-2xl bg-text px-6 py-5 text-white sm:px-8">
+        <div className="reveal mt-8 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-lg font-semibold leading-relaxed sm:text-xl">
             The only way to lose is to not try. And trying costs you 10 minutes.
           </p>

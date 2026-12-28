@@ -8,6 +8,8 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // Off the default scale; without these, white/6, /8 and /12 emit no CSS.
+      opacity: { 6: '0.06', 8: '0.08', 12: '0.12' },
       colors: {
         // Semantic tokens — now mapped to the dark theme
         bg: '#0D0D1A',

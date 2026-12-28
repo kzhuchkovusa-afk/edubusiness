@@ -1,8 +1,12 @@
+import JsonLd from '@/components/shared/JsonLd';
+import { faqSchema } from '@/lib/schema';
+
 type FAQ = { q: string; a: string };
 
 export default function LandingFAQ({ faqs }: { faqs: FAQ[] }) {
   return (
     <div className="reveal mt-8 grid gap-4 md:grid-cols-2">
+      <JsonLd data={faqSchema(faqs)} />
       {faqs.map((f) => (
         <details
           key={f.q}

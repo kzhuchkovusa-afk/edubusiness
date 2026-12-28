@@ -16,7 +16,7 @@ type Item = { icon: LucideIcon; title: string; text: string };
 const items: Item[] = [
   {
     icon: ClipboardList,
-    title: '36+ Lesson Plans',
+    title: '24–35 Core Lesson Plans + Extras',
     text: 'Minute-by-minute scripts. Your teacher opens it, reads it, teaches it. 10-minute prep.',
   },
   {

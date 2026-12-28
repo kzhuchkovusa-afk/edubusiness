@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Container from '@/components/shared/Container';
+import JsonLd from '@/components/shared/JsonLd';
+import { faqSchema, licenseSchema } from '@/lib/schema';
 import Section from '@/components/shared/Section';
 import SectionHeading from '@/components/shared/SectionHeading';
 import Button from '@/components/shared/Button';
@@ -9,7 +11,7 @@ import BestPriceGuarantee from '@/components/shared/BestPriceGuarantee';
 import {
   ArrowRight,
   Check,
-  Coffee,
+  Users,
   Minus,
   ShieldCheck,
   Sparkles,
@@ -20,14 +22,14 @@ const DEMO_HREF = '/contact?demo=true';
 
 export const metadata: Metadata = {
   title:
-    'STEM Curriculum Pricing: $40/month — Licensed Lessons for Afterschool Centers',
+    'STEM Curriculum Pricing: $40/month per Program',
   description:
-    '$40/month for a full year of STEM lessons. 36+ lesson plans, homework, assessments, parent reports. 95% student retention. Best price guarantee. Try free.',
+    '$40/month for a full year of STEM lessons. 24–35 core lesson plans plus extras, homework, parent reports. 95% monthly student retention. Best price guarantee. Try free.',
   alternates: { canonical: '/pricing' },
 };
 
 const curriculum = [
-  '36+ structured lessons — full academic year, 1 class/week, 1.5 hours each',
+  '24–35 core lessons plus extras — academic year, 1 class/week, 1.5 hours each',
   'Minute-by-minute lesson plans (not outlines — actual scripts)',
   'Student worksheets and homework for every lesson',
   'Project-based learning — kids build something real every module',
@@ -59,12 +61,12 @@ const scenarios = [
     ],
     profit: '$710',
     stats: [
-      { label: 'Annual profit', value: '$8,520' },
+      { label: 'Per year', value: '$8,520' },
       { label: 'License / year', value: '$480' },
-      { label: 'ROI', value: '1,675%' },
+      { label: 'Return on license', value: '1,675%' },
     ],
     takeaway:
-      'Your license pays for itself with the first student on day one. Students 2–5 are pure profit.',
+      'Your license pays for itself with the first student on day one. Students 2–5 pay your teacher and your center.',
   },
   {
     tag: 'Typical center',
@@ -77,9 +79,9 @@ const scenarios = [
     ],
     profit: '$2,760',
     stats: [
-      { label: 'Annual profit', value: '$33,120' },
+      { label: 'Per year', value: '$33,120' },
       { label: 'License / year', value: '$480' },
-      { label: 'ROI', value: '6,800%' },
+      { label: 'Return on license', value: '6,800%' },
     ],
     takeaway: 'One program fills two time slots with zero additional rent.',
   },
@@ -94,9 +96,9 @@ const scenarios = [
     ],
     profit: '$5,130',
     stats: [
-      { label: 'Annual profit', value: '$61,560' },
+      { label: 'Per year', value: '$61,560' },
       { label: 'Licenses / year', value: '$1,440' },
-      { label: 'ROI', value: '4,175%' },
+      { label: 'Return on license', value: '4,175%' },
     ],
     takeaway:
       'Three programs. Same rooms. Same admin. $5K/month in new revenue.',
@@ -114,7 +116,7 @@ const compareHeaders = [
 const compareRows: { label: string; cells: string[] }[] = [
   {
     label: 'Annual cost (20 students)',
-    cells: ['$480', '$4,798', '$2,500+', '$120K–$350K', '$5K–$15K + time'],
+    cells: ['$480', '$4,798', '$2,500+', '$175K–$298K', '$5K–$15K + time'],
   },
   {
     label: 'Pricing model',
@@ -164,11 +166,7 @@ const compareRows: { label: string; cells: string[] }[] = [
   },
   {
     label: 'Hours of content per year',
-    cells: ['54+', 'Varies', 'Varies', 'Varies', 'However many you write'],
-  },
-  {
-    label: 'Price per lesson plan',
-    cells: ['$1.11', '~$11/student', '~$5/student', 'N/A', 'Your hourly rate'],
+    cells: ['36+', 'Varies', 'Varies', 'Varies', 'However many you write'],
   },
 ];
 
@@ -227,7 +225,7 @@ const faqs = [
   },
   {
     q: 'How does this compare to hiring someone to write curriculum?',
-    a: 'A freelance curriculum developer charges $50–$150/hour. Writing 36 lesson plans takes 100+ hours minimum — that is $5,000–$15,000 for ONE program. GoCoding gives you 15+ programs at $40/month each. All tested. All updated annually.',
+    a: 'A freelance curriculum developer charges $50–$150/hour. Writing 36 lesson plans takes 100+ hours minimum — that is $5,000–$15,000 for ONE program. GoCoding gives you 14 programs at $40/month each. All tested. All updated annually.',
   },
   {
     q: 'What if I have 50 students — is it still $40?',
@@ -235,7 +233,7 @@ const faqs = [
   },
   {
     q: 'Why is it so cheap? What is the catch?',
-    a: 'No catch. We keep costs low because the curriculum is already created and proven across 500+ students; we have no franchise infrastructure, territory fees, or sales teams to support; and we believe independent centers should not need $350K to compete with Code Ninjas. Our margin comes from volume — thousands of centers, not high per-center fees.',
+    a: 'No catch. We keep costs low because the curriculum is already created and proven across 500+ students; we have no franchise infrastructure, territory fees, or sales teams to support; and we believe independent centers should not need $175K to compete with Code Ninjas. Our margin comes from volume — thousands of centers, not high per-center fees.',
   },
   {
     q: 'What about robotics kits?',
@@ -255,15 +253,15 @@ const faqs = [
   },
   {
     q: 'What is the "best price guarantee" exactly?',
-    a: 'If you find a licensed STEM curriculum for afterschool centers with comparable scope (36+ scripted lessons, homework, assessments, parent reports, trial lesson, marketing materials, full academic year) at a lower price than $40/month — send us the link. We will match it and give you an additional discount.',
+    a: 'If you find a licensed STEM curriculum for afterschool centers with comparable scope (24–35 core scripted lessons plus extras, homework, assessments, parent reports, trial lesson, marketing materials, full academic year) at a lower price than $40/month — send us the link. We will match it and give you an additional discount.',
   },
 ];
 
 const scenarioNote =
-  'These are not projections. At 95% monthly retention and a 2.5-year average student lifetime, this is what centers in our network actually see. And remember — your teacher preps in 10 minutes. This is not a second job. It is a revenue stream that runs on autopilot.';
+  'These are examples, not promises. Your price and group size may differ. Subtract what you pay your teacher, and rent if you add a room. The profit calculator does that math for you. Your teacher preps in 10 minutes per lesson.';
 
 const compareNote =
-  'The closest direct competitor (Brite) charges $19.99 per student per month. With 20 students, that is $4,798/year vs GoCoding’s $480/year — 10× more expensive for a comparable product, without marketing materials, without a scripted trial lesson, and without parent report templates. Franchise alternatives start at $120,000+ and take 8% of your revenue forever. We are not the cheapest because we cut corners — we are the cheapest because we believe every independent center deserves proven STEM curriculum, not just the ones who can write a $350,000 check.';
+  'The closest direct competitor (Brite) charges $19.99 per student per month. With 20 students, that is $4,798/year vs GoCoding’s $480/year — 10× more expensive for a comparable product, without marketing materials, without a scripted trial lesson, and without parent report templates. Franchise alternatives start at about $175,000 and take 8% of your revenue forever. We are not the cheapest because we cut corners — we are the cheapest because we believe every independent center deserves proven STEM curriculum, not just the ones who can write a $175,000 check.';
 
 function CompareCell({ value, go }: { value: string; go?: boolean }) {
   if (value === 'yes') {
@@ -282,6 +280,8 @@ function CompareCell({ value, go }: { value: string; go?: boolean }) {
 export default function PricingPage() {
   return (
     <>
+      <JsonLd data={licenseSchema} />
+      <JsonLd data={faqSchema(faqs)} />
       {/* Section 1 — Hero */}
       <section className="relative overflow-hidden border-b border-border bg-bg">
         <div className="absolute inset-0 hero-grid opacity-70" aria-hidden />
@@ -291,19 +291,20 @@ export default function PricingPage() {
               <Sparkles className="h-3.5 w-3.5" />
               One price. Everything included.
             </span>
-            <div className="mt-6 font-heading text-[88px] font-extrabold leading-none text-primary sm:text-[104px]">
+            <h1 className="mt-6 font-heading text-[88px] font-extrabold leading-none text-primary sm:text-[104px]">
               $40
               <span className="align-top text-2xl font-bold text-text-muted sm:text-3xl">
                 /month
               </span>
-            </div>
+              <span className="sr-only"> per STEM program</span>
+            </h1>
             <p className="mx-auto mt-5 max-w-xl text-lg text-text-muted sm:text-xl">
               One full academic year of STEM lessons. Every week. Every plan.
               Every material. No setup fee. No royalty. No contract.
             </p>
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-sm font-semibold shadow-card">
-              <Coffee className="h-4 w-4 text-warning" />
-              That is $1.11 per lesson plan. Less than a coffee.
+              <Users className="h-4 w-4 text-warning" />
+              About $7 per child a month with 6 kids
             </p>
             <div className="mt-7 flex justify-center">
               <Button href={DEMO_HREF} size="lg">
@@ -360,11 +361,11 @@ export default function PricingPage() {
 
         <div className="reveal mt-8 rounded-2xl border border-border bg-surface p-6 shadow-card sm:p-8">
           <h3 className="text-lg font-bold">
-            Let us count what $40 actually gets you
+            Let us count what one program gets you
           </h3>
           <p className="mt-3 text-[15px] text-text-muted">
-            36+ lesson plans × 1.5 hours = 54+ hours of structured teaching
-            content, plus 36 homework assignments, 36 assessment checkpoints,
+            24–35 core lesson plans × 1.5 hours = 36+ hours of structured
+            teaching content, plus extra lessons, homework, assessments,
             parent reports for every lesson, a scripted trial lesson, marketing
             templates, and an operations playbook —{' '}
             <span className="font-semibold text-text">
@@ -373,9 +374,9 @@ export default function PricingPage() {
           </p>
           <div className="mt-5 grid gap-4 sm:grid-cols-3">
             {[
-              { v: '$0.40', l: 'per document' },
-              { v: '$1.11', l: 'per lesson plan' },
-              { v: '$0.74', l: 'per hour of content' },
+              { v: '$480', l: 'a year per program' },
+              { v: 'About $7', l: 'per child a month, with 6 kids' },
+              { v: '$0', l: 'extra when more kids join' },
             ].map((x) => (
               <div
                 key={x.l}
@@ -388,9 +389,6 @@ export default function PricingPage() {
               </div>
             ))}
           </div>
-          <p className="mt-4 text-sm text-text-muted">
-            You pay more for a single worksheet on Teachers Pay Teachers.
-          </p>
         </div>
       </Section>
 
@@ -433,7 +431,7 @@ export default function PricingPage() {
 
               <div className="mt-4 rounded-xl bg-accent/[0.08] px-4 py-3 text-center">
                 <div className="text-xs font-bold uppercase tracking-wider text-text-muted">
-                  Monthly profit
+                  Left before teacher pay
                 </div>
                 <div className="font-mono text-3xl font-extrabold text-accent">
                   {s.profit}
@@ -457,8 +455,22 @@ export default function PricingPage() {
             </div>
           ))}
         </div>
-        <div className="reveal mt-8 rounded-2xl bg-text px-6 py-5 text-white sm:px-8">
+        <div className="reveal mt-8 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-lg leading-relaxed">{scenarioNote}</p>
+        </div>
+        <div className="reveal mt-6 rounded-2xl border border-accent/30 bg-accent/[0.06] px-6 py-5 sm:px-8">
+          <h3 className="text-xl font-bold">One program free for summer 2027</h3>
+          <p className="mt-2 text-text-muted">
+            Book a 15-minute call and get a complete program, 24–35 core
+            lessons plus extras, free for the whole summer. No payment, no
+            contract.
+          </p>
+          <Link
+            href="/contact"
+            className="mt-3 inline-block font-semibold text-cyan hover:underline"
+          >
+            Book a 15-minute call →
+          </Link>
         </div>
       </Section>
 
@@ -575,7 +587,7 @@ export default function PricingPage() {
             </div>
           ))}
         </div>
-        <div className="reveal mt-8 rounded-2xl bg-text px-6 py-5 text-white sm:px-8">
+        <div className="reveal mt-8 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-lg leading-relaxed">
             The only cost of trying is 10 minutes of your teacher&rsquo;s time.
             The cost of NOT trying is every family that asks about coding and
@@ -634,7 +646,7 @@ export default function PricingPage() {
           </div>
         </div>
 
-        <div className="reveal mt-8 rounded-2xl bg-text px-6 py-5 text-white sm:px-8">
+        <div className="reveal mt-8 rounded-2xl bg-gradient-to-br from-brand to-cyan px-6 py-5 text-white sm:px-8">
           <p className="text-lg leading-relaxed">
             $40/month is not an expense. It is insurance against losing every
             family that walks through your door asking about STEM.
@@ -723,7 +735,7 @@ export default function PricingPage() {
         <Container>
           <div className="reveal mx-auto max-w-2xl rounded-3xl bg-primary p-10 text-center text-white shadow-card sm:p-14">
             <h2 className="text-3xl font-extrabold sm:text-4xl">
-              $40/month. 54+ hours of content. $1.11 per lesson.
+              $40/month. 36+ hours of content. About $7 per child with 6 kids.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-white/85">
               Try one lesson free. Your teacher runs it this week. If it works,

@@ -155,7 +155,7 @@ export default function KoreanSchoolsPage() {
           <SectionHeading
             eyebrow="The pathway"
             title="From age 4 to 12+. They never outgrow your school."
-            description="15 programs across three tracks. Every year a new level — so there's always a reason to stay."
+            description="14 programs across three tracks. Every year a new level — so there's always a reason to stay."
           />
         </div>
         <div className="reveal mt-10">
@@ -214,18 +214,6 @@ export default function KoreanSchoolsPage() {
         </div>
         <div className="mt-10">
           <Guarantees />
-        </div>
-      </Section>
-
-      {/* Endorsement placeholder */}
-      <Section>
-        <div className="reveal mx-auto max-w-3xl rounded-2xl border border-dashed border-border bg-bg p-6 text-center">
-          <div className="text-xs font-semibold uppercase tracking-wider text-text-muted">
-            Endorsement
-          </div>
-          <p className="mt-2 text-[15px] text-text-muted">
-            Recommended by your NAKS regional chapter — endorsement coming soon.
-          </p>
         </div>
       </Section>
 

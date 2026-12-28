@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import Button from '@/components/shared/Button';
+import PrivacyNote from '@/components/shared/PrivacyNote';
+import { trackLead } from '@/lib/track';
 import { Send } from 'lucide-react';
 
 // Netlify Forms: this name must match the form in public/__forms.html so
@@ -38,6 +40,7 @@ export default function ContactForm() {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setState('submitted');
+      trackLead(FORM_NAME);
       form.reset();
     } catch {
       setState('error');
@@ -50,7 +53,7 @@ export default function ContactForm() {
         <p className="text-lg font-semibold">Your spot is reserved.</p>
         <p className="mt-2 text-[15px] text-text-muted">
           We'll call you within one business day to schedule the Zoom and send
-          over your free summer program.
+          over your free summer 2027 program.
         </p>
       </div>
     );
@@ -88,11 +91,27 @@ export default function ContactForm() {
       />
       <Field label="Email" name="email" type="email" autoComplete="email" required />
 
+      {/* Optional and unchecked by default: consent to texts can't be a condition. */}
+      <label className="flex items-start gap-3 text-sm text-text-muted">
+        <input
+          type="checkbox"
+          name="smsConsent"
+          value="yes"
+          className="mt-1 h-4 w-4 shrink-0 accent-primary"
+        />
+        <span>
+          Text me about my request and GoCoding programs. Optional. Message
+          frequency varies. Message and data rates may apply. Reply STOP to stop
+          or HELP for help.
+        </span>
+      </label>
+
       <div className="pt-2">
         <Button type="submit" size="lg" className="w-full sm:w-auto">
           {state === 'submitting' ? 'Sending…' : 'Reserve my call + free program'}{' '}
           <Send className="h-4 w-4" />
         </Button>
+        <PrivacyNote className="mt-3" />
         {state === 'error' && (
           <p className="mt-3 text-sm text-danger">
             Something went wrong. Please try again, or email us directly.

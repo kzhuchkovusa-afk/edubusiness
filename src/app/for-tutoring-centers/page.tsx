@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     title: content.meta.title,
     description: content.meta.description,
     type: 'website',
+    images: ['/images/og-image.png'],
     url: '/for-tutoring-centers',
   },
 };
