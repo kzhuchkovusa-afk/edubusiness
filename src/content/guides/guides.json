@@ -918,5 +918,216 @@
         "url": "https://afterschoolalliance.org/Issue-School-Age-Child-Care.cfm"
       }
     ]
+  },
+  {
+    "slug": "stem-summer-camp-at-your-center",
+    "title": "How to Run a One-Week STEM Summer Camp at Your Center",
+    "description": "The math for a half-day week with 8 kids, a daily schedule, staffing, and what to do from January to June.",
+    "updated": "2026-12-28",
+    "answer": "Start with one half-day week, one age group, and 8 kids. At $200 per child, that brings in $1,600. After a teacher, a helper, supplies, and a curriculum license, about $620 is left, before rent and insurance. Open sign-up in January or February, when many camps do.",
+    "sections": [
+      {
+        "heading": "What families pay for camp",
+        "table": {
+          "head": [
+            "Camp",
+            "Price we found"
+          ],
+          "rows": [
+            [
+              "Code Ninjas, half day, one Oregon location",
+              "$250 a week, or $225 per camp if you book morning and afternoon"
+            ],
+            [
+              "Code Ninjas, one Colorado location",
+              "$199 to $428, depending on the camp"
+            ],
+            [
+              "Day camps of all kinds, average paid in 2024",
+              "About $100 a day"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Checked in December 2026 from search results. Each location sets its own price, so call two camps near you before you set yours."
+        ]
+      },
+      {
+        "heading": "The math for one half-day week",
+        "table": {
+          "head": [
+            "Line",
+            "5 kids",
+            "8 kids"
+          ],
+          "rows": [
+            [
+              "Income at $200 per child",
+              "$1,000",
+              "$1,600"
+            ],
+            [
+              "Teacher: 20 hours × $25",
+              "−$500",
+              "−$500"
+            ],
+            [
+              "Helper: 20 hours × $18",
+              "−$360",
+              "−$360"
+            ],
+            [
+              "Supplies and snacks: $10 per child",
+              "−$50",
+              "−$80"
+            ],
+            [
+              "Curriculum license for the month",
+              "−$40",
+              "−$40"
+            ],
+            [
+              "Left before rent and insurance",
+              "$50",
+              "$620"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "This is an example, not a promise. It counts 15 camp hours plus 5 hours to set up and clean up. It assumes you already have laptops.",
+          "With 5 kids you almost break even. So set a minimum, such as 6 kids, and a date when you decide if the week runs."
+        ]
+      },
+      {
+        "heading": "A simple day, 9 to 12",
+        "table": {
+          "head": [
+            "Time",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "9:00–9:15",
+              "Arrival and a short warm-up game"
+            ],
+            [
+              "9:15–10:30",
+              "Lesson 1: build something new"
+            ],
+            [
+              "10:30–11:00",
+              "Snack and time to move"
+            ],
+            [
+              "11:00–11:45",
+              "Lesson 2: improve it and add your own idea"
+            ],
+            [
+              "11:45–12:00",
+              "Show and tell, clean up, pickup"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "On Friday, invite parents for the last 20 minutes. Each child shows one project. That is also the best time to offer a weekly class for September."
+        ]
+      },
+      {
+        "heading": "Pick one age group",
+        "table": {
+          "head": [
+            "Ages",
+            "Theme that fits one week",
+            "What you need"
+          ],
+          "rows": [
+            [
+              "7–8",
+              "Coding in Minecraft",
+              "A laptop with Minecraft per child"
+            ],
+            [
+              "9–10",
+              "Build 3D worlds",
+              "A laptop with a browser per child"
+            ],
+            [
+              "11+",
+              "Make a Roblox game",
+              "A Windows or Mac laptop per child"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Do not mix ages 7 and 12 in one room. The young ones get lost and the older ones get bored."
+        ]
+      },
+      {
+        "heading": "Staff and rules to check first",
+        "list": [
+          "Count adults. American Camp Association guidance for day camps is 1 adult for 8 kids ages 6–8, and 1 for 10 kids ages 9–14. We suggest two adults even for a small group.",
+          "Call your state child care office. Ask if a one-week camp needs a license or an exemption. Rules differ: Georgia, for example, asks day camps to apply for an exemption every year.",
+          "Ask your city or county about local permits.",
+          "Ask your insurance company if your policy covers a summer camp.",
+          "Collect allergies, emergency contacts, and pickup names before day one."
+        ]
+      },
+      {
+        "heading": "What to do from January to June",
+        "list": [
+          "January: pick the week, the age group, and the price. Call the state office.",
+          "February: open sign-up for families you already teach. Give them one week before everyone else.",
+          "March and April: invite their friends and nearby schools.",
+          "May: check your minimum. Run the week, or move families to another one.",
+          "June: your teacher runs one lesson with real kids as a rehearsal."
+        ]
+      },
+      {
+        "heading": "Where we fit in",
+        "paragraphs": [
+          "We sell a curriculum license, so here is our part. One GoCoding program is $40 a month and has 24–35 core lessons of 1.5 hours. They are written for a weekly class, so for camp your teacher picks a few and splits them into shorter parts. Right now you can book a 15-minute call and get one program free for summer 2027. Free materials such as Code.org can work for a week too, if your teacher has time to plan it."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much should I charge for a week of STEM camp?",
+        "a": "One Code Ninjas location lists half-day camps at $250 a week, and another starts at $199. $200 is a simple place to start. Check two camps near you first."
+      },
+      {
+        "q": "How many kids do I need to run a camp week?",
+        "a": "In our example, 5 kids at $200 almost break even with a teacher and a helper. With 8 kids, about $620 is left before rent and insurance."
+      },
+      {
+        "q": "When should I open camp registration?",
+        "a": "January or February. City programs and YMCAs often open summer sign-up between late January and early March, and some camps open earlier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Enrichment.kids, Code Ninjas camps in Beaverton, OR",
+        "url": "https://enrichment.kids/or/beaverton/code-ninjas-coding-camps"
+      },
+      {
+        "label": "Macaroni KID, Code Ninjas Parker, CO summer camps",
+        "url": "https://highlandsranch.macaronikid.com/directory/5e59e3dc5f50ed753057e719/code-ninjas-parker-summer-camps"
+      },
+      {
+        "label": "ActivityHero, what families paid for camp in 2024",
+        "url": "https://www.activityhero.com/blog/how-families-lower-summer-camp-cost/"
+      },
+      {
+        "label": "American Camp Association, camper-to-staff ratios",
+        "url": "https://www.acacamps.org/sites/default/files/resource_library/09-CSA-Camper-to-staff-ratios.doc"
+      },
+      {
+        "label": "Georgia DECAL, child care exemptions",
+        "url": "https://www.decal.ga.gov/CCS/Exemptions.aspx"
+      },
+      {
+        "label": "YMCA of Metropolitan Chicago, 2026 camp registration dates",
+        "url": "https://www.ymcachicago.org/News-Events/Summer-Camp-2026-Registration-Timeline/"
+      }
+    ]
   }
 ]
